@@ -1,0 +1,1473 @@
+food_web,spectrum,scale,index,real,imaginary
+Afon Bidno,coupling_B,original,1,-1.458766621017812,163.6886239476716
+Afon Bidno,coupling_B,original,2,-1.458766621017812,-163.6886239476716
+Afon Bidno,coupling_B,original,3,-0.21134784025070452,90.41582067667909
+Afon Bidno,coupling_B,original,4,-0.21134784025070452,-90.41582067667909
+Afon Bidno,coupling_B,original,5,-0.21832993251398095,27.61154101159997
+Afon Bidno,coupling_B,original,6,-0.21832993251398095,-27.61154101159997
+Afon Bidno,coupling_B,original,7,21.015637736863365,0.0
+Afon Bidno,coupling_B,original,8,-16.229916061989464,0.0
+Afon Bidno,coupling_B,original,9,-0.1626289323036345,6.328163934994624
+Afon Bidno,coupling_B,original,10,-0.1626289323036345,-6.328163934994624
+Afon Bidno,coupling_B,original,11,-0.19477008560419107,3.458954303317186
+Afon Bidno,coupling_B,original,12,-0.19477008560419107,-3.458954303317186
+Afon Bidno,coupling_B,original,13,-0.1010722797765984,0.6903593974025958
+Afon Bidno,coupling_B,original,14,-0.1010722797765984,-0.6903593974025958
+Afon Bidno,coupling_B,original,15,-0.09153141346489484,0.0
+Afon Bidno,coupling_B,original,16,-0.00017943923758535578,0.0037464761144039268
+Afon Bidno,coupling_B,original,17,-0.00017943923758535578,-0.0037464761144039268
+Afon Bidno,coupling_B,original,18,5.932678369490317e-15,0.0
+Afon Bidno,coupling_B,original,19,-5.4112680801761736e-15,0.0
+Afon Bidno,coupling_B,original,20,-1.780675313133131e-16,1.1289907578575122e-15
+Afon Bidno,coupling_B,original,21,-1.780675313133131e-16,-1.1289907578575122e-15
+Afon Bidno,coupling_B,original,22,4.910753908924101e-16,1.4062327013221914e-16
+Afon Bidno,coupling_B,original,23,4.910753908924101e-16,-1.4062327013221914e-16
+Afon Bidno,coupling_B,original,24,3.965503593545121e-16,0.0
+Afon Bidno,coupling_B,original,25,-2.318110135208946e-16,1.3344000845968184e-16
+Afon Bidno,coupling_B,original,26,-2.318110135208946e-16,-1.3344000845968184e-16
+Afon Bidno,coupling_B,original,27,-2.030350796953433e-16,0.0
+Afon Bidno,coupling_B,original,28,-1.0724601142387595e-16,0.0
+Afon Bidno,coupling_B,original,29,-2.1603644127116003e-17,2.8592282452153955e-17
+Afon Bidno,coupling_B,original,30,-2.1603644127116003e-17,-2.8592282452153955e-17
+Afon Bidno,coupling_B,original,31,3.9150697680679644e-17,0.0
+Afon Bidno,no_delay,lambda_over_d_A,1,-4.13882677644933,15.577792689159908
+Afon Bidno,no_delay,lambda_over_d_A,2,-4.13882677644933,-15.577792689159908
+Afon Bidno,no_delay,lambda_over_d_A,3,-4.0201133882204285,8.604623072473448
+Afon Bidno,no_delay,lambda_over_d_A,4,-4.0201133882204285,-8.604623072473448
+Afon Bidno,no_delay,lambda_over_d_A,5,-4.020777854590728,2.6277138345572815
+Afon Bidno,no_delay,lambda_over_d_A,6,-4.020777854590728,-2.6277138345572815
+Afon Bidno,no_delay,lambda_over_d_A,7,-2.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,8,-5.544556131505892,0.0
+Afon Bidno,no_delay,lambda_over_d_A,9,-4.01547694477226,0.6022338236154919
+Afon Bidno,no_delay,lambda_over_d_A,10,-4.01547694477226,-0.6022338236154919
+Afon Bidno,no_delay,lambda_over_d_A,11,-4.018535729254844,0.3291790947890067
+Afon Bidno,no_delay,lambda_over_d_A,12,-4.018535729254844,-0.3291790947890067
+Afon Bidno,no_delay,lambda_over_d_A,13,-4.009618768751357,0.06569959056647058
+Afon Bidno,no_delay,lambda_over_d_A,14,-4.009618768751357,-0.06569959056647058
+Afon Bidno,no_delay,lambda_over_d_A,15,-4.008710790946338,0.0
+Afon Bidno,no_delay,lambda_over_d_A,16,-4.000017076734937,0.00035654174870289687
+Afon Bidno,no_delay,lambda_over_d_A,17,-4.000017076734937,-0.00035654174870289687
+Afon Bidno,no_delay,lambda_over_d_A,18,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,19,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,20,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,21,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,22,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,23,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,24,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,25,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,26,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,27,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,28,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,29,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,30,-4.0,0.0
+Afon Bidno,no_delay,lambda_over_d_A,31,-4.0,0.0
+Afon Bidno,self_delay_only,lambda_over_d_A,1,-1.135556426004051,15.641557213098514
+Afon Bidno,self_delay_only,lambda_over_d_A,2,-0.33660368377861166,-0.0637645239386045
+Afon Bidno,self_delay_only,lambda_over_d_A,3,-1.135556426004051,-15.641557213098514
+Afon Bidno,self_delay_only,lambda_over_d_A,4,-0.33660368377861166,0.0637645239386045
+Afon Bidno,self_delay_only,lambda_over_d_A,5,-1.0112487465379179,8.718630713742641
+Afon Bidno,self_delay_only,lambda_over_d_A,6,-0.34219797501584626,-0.1140076412691872
+Afon Bidno,self_delay_only,lambda_over_d_A,7,-1.0112487465379179,-8.718630713742641
+Afon Bidno,self_delay_only,lambda_over_d_A,8,-0.34219797501584626,0.1140076412691872
+Afon Bidno,self_delay_only,lambda_over_d_A,9,-0.9527067001209883,2.9521665763345486
+Afon Bidno,self_delay_only,lambda_over_d_A,10,-0.40140448780307314,-0.32445274177726796
+Afon Bidno,self_delay_only,lambda_over_d_A,11,-0.9527067001209883,-2.9521665763345486
+Afon Bidno,self_delay_only,lambda_over_d_A,12,-0.40140448780307314,0.32445274177726796
+Afon Bidno,self_delay_only,lambda_over_d_A,13,0.3333333333333336,0.7453559924999299
+Afon Bidno,self_delay_only,lambda_over_d_A,14,0.33333333333333337,-0.7453559924999298
+Afon Bidno,self_delay_only,lambda_over_d_A,15,-1.910512930869762,0.0
+Afon Bidno,self_delay_only,lambda_over_d_A,16,-0.9673765339694632,0.0
+Afon Bidno,self_delay_only,lambda_over_d_A,17,-0.7778840817778097,1.293613415331756
+Afon Bidno,self_delay_only,lambda_over_d_A,18,-0.5709261963277843,-0.6913795917162638
+Afon Bidno,self_delay_only,lambda_over_d_A,19,-0.7778840817778097,-1.293613415331756
+Afon Bidno,self_delay_only,lambda_over_d_A,20,-0.5709261963277843,0.6913795917162638
+Afon Bidno,self_delay_only,lambda_over_d_A,21,-0.734942289457065,1.1202024678758054
+Afon Bidno,self_delay_only,lambda_over_d_A,22,-0.6169267731311132,-0.7910233730867985
+Afon Bidno,self_delay_only,lambda_over_d_A,23,-0.734942289457065,-1.1202024678758054
+Afon Bidno,self_delay_only,lambda_over_d_A,24,-0.6169267731311132,0.7910233730867985
+Afon Bidno,self_delay_only,lambda_over_d_A,25,-0.6832711293932536,0.9745916576764379
+Afon Bidno,self_delay_only,lambda_over_d_A,26,-0.6596809726914376,-0.9088920671099672
+Afon Bidno,self_delay_only,lambda_over_d_A,27,-0.6832711293932536,-0.9745916576764379
+Afon Bidno,self_delay_only,lambda_over_d_A,28,-0.6596809726914376,0.9088920671099672
+Afon Bidno,self_delay_only,lambda_over_d_A,29,-0.6710220621398357,0.9412578405713546
+Afon Bidno,self_delay_only,lambda_over_d_A,30,-0.6710220621398355,-0.9412578405713543
+Afon Bidno,self_delay_only,lambda_over_d_A,31,-0.6667382351212321,0.9429843126052595
+Afon Bidno,self_delay_only,lambda_over_d_A,32,-0.6666121749470381,-0.9426277708565566
+Afon Bidno,self_delay_only,lambda_over_d_A,33,-0.6667382351212321,-0.9429843126052595
+Afon Bidno,self_delay_only,lambda_over_d_A,34,-0.6666121749470381,0.9426277708565566
+Afon Bidno,self_delay_only,lambda_over_d_A,35,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,36,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,37,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,38,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,39,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,40,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,41,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,42,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,43,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,44,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,45,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,46,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,47,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,48,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,49,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,50,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,51,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,52,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,53,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,54,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,55,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,56,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,57,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,58,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,59,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,60,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,self_delay_only,lambda_over_d_A,61,-0.6666666666666667,0.9428090415820636
+Afon Bidno,self_delay_only,lambda_over_d_A,62,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,1,-1.1381525170486697,-1.1247979305508577
+Afon Bidno,both_delays,lambda_over_d_A,2,-0.051432770287635585,0.9827002526220358
+Afon Bidno,both_delays,lambda_over_d_A,3,-0.2206711229201034,0.1420976779288238
+Afon Bidno,both_delays,lambda_over_d_A,4,-1.1381525170486697,1.1247979305508577
+Afon Bidno,both_delays,lambda_over_d_A,5,-0.051432770287635585,-0.9827002526220358
+Afon Bidno,both_delays,lambda_over_d_A,6,-0.2206711229201034,-0.1420976779288238
+Afon Bidno,both_delays,lambda_over_d_A,7,-0.9479297459837774,-1.0321790318659014
+Afon Bidno,both_delays,lambda_over_d_A,8,-0.32969396088419256,0.9115867415750278
+Afon Bidno,both_delays,lambda_over_d_A,9,-0.13263270338844085,0.12059229029087348
+Afon Bidno,both_delays,lambda_over_d_A,10,-0.9479297459837774,1.0321790318659014
+Afon Bidno,both_delays,lambda_over_d_A,11,-0.32969396088419256,-0.9115867415750278
+Afon Bidno,both_delays,lambda_over_d_A,12,-0.13263270338844085,-0.12059229029087348
+Afon Bidno,both_delays,lambda_over_d_A,13,-0.758012964177059,-0.9666751650995449
+Afon Bidno,both_delays,lambda_over_d_A,14,-0.569808499703846,0.9252300527777425
+Afon Bidno,both_delays,lambda_over_d_A,15,-0.0824349463755072,0.04144511232180185
+Afon Bidno,both_delays,lambda_over_d_A,16,-0.758012964177059,0.9666751650995449
+Afon Bidno,both_delays,lambda_over_d_A,17,-0.569808499703846,-0.9252300527777425
+Afon Bidno,both_delays,lambda_over_d_A,18,-0.0824349463755072,-0.04144511232180185
+Afon Bidno,both_delays,lambda_over_d_A,19,-0.6841925730470426,0.8698481414078207
+Afon Bidno,both_delays,lambda_over_d_A,20,-0.6841925730470426,-0.8698481414078211
+Afon Bidno,both_delays,lambda_over_d_A,21,-0.04187126416232569,0.0
+Afon Bidno,both_delays,lambda_over_d_A,22,-0.6552050665522042,0.997284409506566
+Afon Bidno,both_delays,lambda_over_d_A,23,-0.6552050665522038,-0.9972844095065662
+Afon Bidno,both_delays,lambda_over_d_A,24,-0.09984627715200324,0.0
+Afon Bidno,both_delays,lambda_over_d_A,25,-0.6879656296068437,-0.9482814083010667
+Afon Bidno,both_delays,lambda_over_d_A,26,-0.6448495336222413,0.9386948607524334
+Afon Bidno,both_delays,lambda_over_d_A,27,-0.07744124702732415,0.0095865475486333
+Afon Bidno,both_delays,lambda_over_d_A,28,-0.6879656296068437,0.9482814083010667
+Afon Bidno,both_delays,lambda_over_d_A,29,-0.6448495336222413,-0.9386948607524334
+Afon Bidno,both_delays,lambda_over_d_A,30,-0.07744124702732415,-0.0095865475486333
+Afon Bidno,both_delays,lambda_over_d_A,31,-0.6782610684321193,-0.9461300558666941
+Afon Bidno,both_delays,lambda_over_d_A,32,-0.6546958083416278,0.9408898627519526
+Afon Bidno,both_delays,lambda_over_d_A,33,-0.0772995334826625,0.005240193114741387
+Afon Bidno,both_delays,lambda_over_d_A,34,-0.6782610684321193,0.9461300558666941
+Afon Bidno,both_delays,lambda_over_d_A,35,-0.6546958083416278,-0.9408898627519526
+Afon Bidno,both_delays,lambda_over_d_A,36,-0.0772995334826625,-0.005240193114741387
+Afon Bidno,both_delays,lambda_over_d_A,37,-0.6689404146666456,-0.9436783542796526
+Afon Bidno,both_delays,lambda_over_d_A,38,-0.6642363462545054,0.9426314665840902
+Afon Bidno,both_delays,lambda_over_d_A,39,-0.07707964933525918,0.001046887695562462
+Afon Bidno,both_delays,lambda_over_d_A,40,-0.6689404146666456,0.9436783542796526
+Afon Bidno,both_delays,lambda_over_d_A,41,-0.6642363462545054,-0.9426314665840902
+Afon Bidno,both_delays,lambda_over_d_A,42,-0.07707964933525918,-0.001046887695562462
+Afon Bidno,both_delays,lambda_over_d_A,43,-0.6665972310500683,-0.9431209178971978
+Afon Bidno,both_delays,lambda_over_d_A,44,-0.6665972310500683,0.943120917897198
+Afon Bidno,both_delays,lambda_over_d_A,45,-0.07706194815627276,0.0
+Afon Bidno,both_delays,lambda_over_d_A,46,-0.6666792969289483,-0.942812496313963
+Afon Bidno,both_delays,lambda_over_d_A,47,-0.6666537639531146,0.9428068098518184
+Afon Bidno,both_delays,lambda_over_d_A,48,-0.07692334937434721,5.6864621442631295e-06
+Afon Bidno,both_delays,lambda_over_d_A,49,-0.6666792969289483,0.942812496313963
+Afon Bidno,both_delays,lambda_over_d_A,50,-0.6666537639531146,-0.9428068098518184
+Afon Bidno,both_delays,lambda_over_d_A,51,-0.07692334937434721,-5.6864621442631295e-06
+Afon Bidno,both_delays,lambda_over_d_A,52,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,53,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,54,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,55,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,56,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,57,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,58,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,59,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,60,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,61,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,62,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,63,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,64,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,65,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,66,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,67,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,68,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,69,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,70,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,71,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,72,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,73,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,74,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,75,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,76,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,77,-0.6666666666666666,-0.9428090415820634
+Afon Bidno,both_delays,lambda_over_d_A,78,-0.6666666666666667,0.9428090415820636
+Afon Bidno,both_delays,lambda_over_d_A,79,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,coupling_B,original,1,-0.038780547175392144,142.03453832637896
+Bridge Brook Lake,coupling_B,original,2,-0.038780547175392144,-142.03453832637896
+Bridge Brook Lake,coupling_B,original,3,-0.3885613086825801,57.02493302338185
+Bridge Brook Lake,coupling_B,original,4,-0.3885613086825801,-57.02493302338185
+Bridge Brook Lake,coupling_B,original,5,-0.3824994262790823,25.957435536492195
+Bridge Brook Lake,coupling_B,original,6,-0.3824994262790823,-25.957435536492195
+Bridge Brook Lake,coupling_B,original,7,0.27545013807072927,8.755731077284702
+Bridge Brook Lake,coupling_B,original,8,0.27545013807072927,-8.755731077284702
+Bridge Brook Lake,coupling_B,original,9,-0.1312244132667632,3.551164477244666
+Bridge Brook Lake,coupling_B,original,10,-0.1312244132667632,-3.551164477244666
+Bridge Brook Lake,coupling_B,original,11,1.2674008736446203,0.0
+Bridge Brook Lake,coupling_B,original,12,0.004063926949022037,1.1115427396155353
+Bridge Brook Lake,coupling_B,original,13,0.004063926949022037,-1.1115427396155353
+Bridge Brook Lake,coupling_B,original,14,-0.0031729920124894673,0.924498812330105
+Bridge Brook Lake,coupling_B,original,15,-0.0031729920124894673,-0.924498812330105
+Bridge Brook Lake,coupling_B,original,16,0.0005884965483990978,0.6526987245162508
+Bridge Brook Lake,coupling_B,original,17,0.0005884965483990978,-0.6526987245162508
+Bridge Brook Lake,coupling_B,original,18,-0.010305029561568278,0.568015996297279
+Bridge Brook Lake,coupling_B,original,19,-0.010305029561568278,-0.568015996297279
+Bridge Brook Lake,coupling_B,original,20,-7.689766710124515e-05,0.18802322320052667
+Bridge Brook Lake,coupling_B,original,21,-7.689766710124515e-05,-0.18802322320052667
+Bridge Brook Lake,coupling_B,original,22,-8.544724294269612e-08,0.13017744213916338
+Bridge Brook Lake,coupling_B,original,23,-8.544724294269612e-08,-0.13017744213916338
+Bridge Brook Lake,coupling_B,original,24,0.08163540340352501,0.0
+Bridge Brook Lake,coupling_B,original,25,4.0404164063274065e-16,7.902742717870427e-15
+Bridge Brook Lake,coupling_B,original,26,4.0404164063274065e-16,-7.902742717870427e-15
+Bridge Brook Lake,coupling_B,original,27,-3.3891964747016317e-16,6.141707997935265e-15
+Bridge Brook Lake,coupling_B,original,28,-3.3891964747016317e-16,-6.141707997935265e-15
+Bridge Brook Lake,coupling_B,original,29,-3.3756751445886845e-15,0.0
+Bridge Brook Lake,coupling_B,original,30,2.8317116455769584e-15,0.0
+Bridge Brook Lake,coupling_B,original,31,-5.50853029661584e-16,0.0
+Bridge Brook Lake,coupling_B,original,32,1.395515968140078e-16,3.111739346624548e-16
+Bridge Brook Lake,coupling_B,original,33,1.395515968140078e-16,-3.111739346624548e-16
+Bridge Brook Lake,coupling_B,original,34,2.395544819574965e-16,1.3565171271864814e-16
+Bridge Brook Lake,coupling_B,original,35,2.395544819574965e-16,-1.3565171271864814e-16
+Bridge Brook Lake,coupling_B,original,36,2.0020721480611516e-17,2.327670927508632e-16
+Bridge Brook Lake,coupling_B,original,37,2.0020721480611516e-17,-2.327670927508632e-16
+Bridge Brook Lake,coupling_B,original,38,-1.314572378848912e-16,0.0
+Bridge Brook Lake,coupling_B,original,39,8.100187912881149e-17,0.0
+Bridge Brook Lake,coupling_B,original,40,-3.953689170608205e-18,7.27383645142987e-17
+Bridge Brook Lake,coupling_B,original,41,-3.953689170608205e-18,-7.27383645142987e-17
+Bridge Brook Lake,coupling_B,original,42,-7.119465218189382e-17,0.0
+Bridge Brook Lake,coupling_B,original,43,-2.5088613649136878e-17,0.0
+Bridge Brook Lake,coupling_B,original,44,1.5243108480210486e-17,0.0
+Bridge Brook Lake,coupling_B,original,45,-7.216676224352541e-18,0.0
+Bridge Brook Lake,coupling_B,original,46,-2.9036034297457934e-18,0.0
+Bridge Brook Lake,coupling_B,original,47,-3.1857036398467874e-19,0.0
+Bridge Brook Lake,coupling_B,original,48,-5.375832166452247e-31,0.0
+Bridge Brook Lake,coupling_B,original,49,-1.6563427897332716e-31,1.4473964707954811e-31
+Bridge Brook Lake,coupling_B,original,50,-1.6563427897332716e-31,-1.4473964707954811e-31
+Bridge Brook Lake,coupling_B,original,51,7.206125803676124e-32,0.0
+Bridge Brook Lake,coupling_B,original,52,9.57166060245188e-33,1.2504191345519347e-32
+Bridge Brook Lake,coupling_B,original,53,9.57166060245188e-33,-1.2504191345519347e-32
+Bridge Brook Lake,coupling_B,original,54,-5.6006702070179754e-33,4.046146177862998e-33
+Bridge Brook Lake,coupling_B,original,55,-5.6006702070179754e-33,-4.046146177862998e-33
+Bridge Brook Lake,coupling_B,original,56,-3.975014221869308e-33,0.0
+Bridge Brook Lake,coupling_B,original,57,2.705936739048414e-33,0.0
+Bridge Brook Lake,coupling_B,original,58,1.0290250214139046e-35,0.0
+Bridge Brook Lake,coupling_B,original,59,1.224550416712634e-46,0.0
+Bridge Brook Lake,coupling_B,original,60,2.4116525390003904e-47,0.0
+Bridge Brook Lake,coupling_B,original,61,-6.301244630747278e-48,0.0
+Bridge Brook Lake,coupling_B,original,62,1.2022090896249868e-48,5.331900462928825e-49
+Bridge Brook Lake,coupling_B,original,63,1.2022090896249868e-48,-5.331900462928825e-49
+Bridge Brook Lake,coupling_B,original,64,1.3478355742031432e-48,0.0
+Bridge Brook Lake,coupling_B,original,65,-2.5150733336756103e-49,1.0401234463581571e-49
+Bridge Brook Lake,coupling_B,original,66,-2.5150733336756103e-49,-1.0401234463581571e-49
+Bridge Brook Lake,coupling_B,original,67,1.7467106558077657e-50,1.6245225928615807e-49
+Bridge Brook Lake,coupling_B,original,68,1.7467106558077657e-50,-1.6245225928615807e-49
+Bridge Brook Lake,coupling_B,original,69,-1.081881717441394e-51,0.0
+Bridge Brook Lake,coupling_B,original,70,2.694906996500685e-63,0.0
+Bridge Brook Lake,coupling_B,original,71,3.822400207647429e-64,0.0
+Bridge Brook Lake,coupling_B,original,72,-5.479162591100586e-75,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,1,-4.06119697087453,224.13514347348556
+Bridge Brook Lake,no_delay,lambda_over_d_A,2,-4.06119697087453,-224.13514347348556
+Bridge Brook Lake,no_delay,lambda_over_d_A,3,-4.613162444121105,89.98720800846104
+Bridge Brook Lake,no_delay,lambda_over_d_A,4,-4.613162444121105,-89.98720800846104
+Bridge Brook Lake,no_delay,lambda_over_d_A,5,-4.60359659557302,40.96168162145463
+Bridge Brook Lake,no_delay,lambda_over_d_A,6,-4.60359659557302,-40.96168162145463
+Bridge Brook Lake,no_delay,lambda_over_d_A,7,-3.5653306798209363,13.81682979609467
+Bridge Brook Lake,no_delay,lambda_over_d_A,8,-3.5653306798209363,-13.81682979609467
+Bridge Brook Lake,no_delay,lambda_over_d_A,9,-4.207076412831254,5.6038536047915235
+Bridge Brook Lake,no_delay,lambda_over_d_A,10,-4.207076412831254,-5.6038536047915235
+Bridge Brook Lake,no_delay,lambda_over_d_A,11,-2.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,12,-3.9935869904565626,1.7540507707227797
+Bridge Brook Lake,no_delay,lambda_over_d_A,13,-3.9935869904565626,-1.7540507707227797
+Bridge Brook Lake,no_delay,lambda_over_d_A,14,-4.005007085095917,1.4588893404681915
+Bridge Brook Lake,no_delay,lambda_over_d_A,15,-4.005007085095917,-1.4588893404681915
+Bridge Brook Lake,no_delay,lambda_over_d_A,16,-3.9990713332132923,1.0299799188859764
+Bridge Brook Lake,no_delay,lambda_over_d_A,17,-3.9990713332132923,-1.0299799188859764
+Bridge Brook Lake,no_delay,lambda_over_d_A,18,-4.016261673438704,0.8963478061425905
+Bridge Brook Lake,no_delay,lambda_over_d_A,19,-4.016261673438704,-0.8963478061425905
+Bridge Brook Lake,no_delay,lambda_over_d_A,20,-4.000121347031866,0.2967067912141087
+Bridge Brook Lake,no_delay,lambda_over_d_A,21,-4.000121347031866,-0.2967067912141087
+Bridge Brook Lake,no_delay,lambda_over_d_A,22,-4.000000134838542,0.2054242581746321
+Bridge Brook Lake,no_delay,lambda_over_d_A,23,-4.000000134838542,-0.2054242581746321
+Bridge Brook Lake,no_delay,lambda_over_d_A,24,-3.871176665408524,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,25,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,26,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,27,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,28,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,29,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,30,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,31,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,32,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,33,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,34,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,35,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,36,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,37,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,38,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,39,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,40,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,41,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,42,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,43,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,44,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,45,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,46,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,47,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,48,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,49,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,50,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,51,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,52,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,53,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,54,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,55,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,56,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,57,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,58,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,59,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,60,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,61,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,62,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,63,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,64,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,65,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,66,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,67,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,68,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,69,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,70,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,71,-4.0,0.0
+Bridge Brook Lake,no_delay,lambda_over_d_A,72,-4.0,0.0
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,1,-1.0611824831695458,224.13960493158194
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,2,-0.33334782103836635,-0.004461458096356766
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,3,-1.0611824831695458,-224.13960493158194
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,4,-0.33334782103836635,0.004461458096356766
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,5,-1.6130044860548907,89.99831708136419
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,6,-0.333491291399536,-0.011109072903168406
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,7,-1.6130044860548907,-89.99831708136419
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,8,-0.333491291399536,0.011109072903168406
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,9,-1.602841595844211,40.9860567773042
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,10,-0.3340883330621228,-0.024375155849569865
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,11,-1.602841595844211,-40.9860567773042
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,12,-0.3340883330621228,0.024375155849569865
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,13,-0.5641345232359392,13.888810325900923
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,14,-0.3345294899183304,-0.0719805298062506
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,15,-0.5641345232359392,-13.888810325900923
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,16,-0.3345294899183304,0.0719805298062506
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,17,-1.1821497883845629,5.773397091155941
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,18,-0.35825995778002595,-0.16954348636441752
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,19,-1.1821497883845629,-5.773397091155941
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,20,-0.35825995778002595,0.16954348636441752
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,21,0.3333333333333336,0.7453559924999299
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,22,0.33333333333333337,-0.7453559924999298
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,23,-0.8849186173428971,2.1844020147691268
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,24,-0.4420017064469986,-0.4303512440463475
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,25,-0.8849186173428971,-2.1844020147691268
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,26,-0.4420017064469986,0.4303512440463475
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,27,-0.871884964308725,1.9379132844993083
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,28,-0.466455454120526,-0.47902394403111676
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,29,-0.871884964308725,-1.9379132844993083
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,30,-0.466455454120526,0.47902394403111676
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,31,-0.8240558727949305,1.600959861026615
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,32,-0.5083487937516953,-0.5709799421406384
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,33,-0.8240558727949305,-1.600959861026615
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,34,-0.5083487937516953,0.5709799421406384
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,35,-0.8203509749512139,1.4995767188603102
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,36,-0.5292440318208236,-0.60322891271772
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,37,-0.8203509749512139,-1.4995767188603102
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,38,-0.5292440318208236,0.60322891271772
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,39,-0.7184752344034919,1.1041436501825186
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,40,-0.6149794459617084,-0.80743685896841
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,41,-0.7184752344034919,-1.1041436501825186
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,42,-0.6149794459617084,0.80743685896841
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,43,-0.702741277296878,1.0517853602303249
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,44,-0.6305921908749968,-0.846361102055693
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,45,-0.702741277296878,-1.0517853602303249
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,46,-0.6305921908749968,0.846361102055693
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,47,-0.6022549993709287,0.96316205154458
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,48,-0.6022549993709287,-0.9631620515445801
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,49,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,50,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,51,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,52,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,53,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,54,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,55,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,56,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,57,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,58,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,59,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,60,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,61,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,62,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,63,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,64,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,65,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,66,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,67,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,68,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,69,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,70,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,71,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,72,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,73,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,74,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,75,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,76,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,77,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,78,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,79,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,80,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,81,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,82,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,83,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,84,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,85,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,86,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,87,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,88,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,89,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,90,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,91,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,92,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,93,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,94,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,95,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,96,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,97,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,98,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,99,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,100,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,101,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,102,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,103,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,104,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,105,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,106,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,107,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,108,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,109,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,110,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,111,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,112,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,113,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,114,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,115,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,116,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,117,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,118,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,119,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,120,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,121,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,122,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,123,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,124,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,125,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,126,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,127,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,128,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,129,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,130,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,131,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,132,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,133,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,134,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,135,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,136,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,137,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,138,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,139,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,140,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,141,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,142,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,143,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,self_delay_only,lambda_over_d_A,144,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,1,-1.1357474704223345,-1.1356848089235054
+Bridge Brook Lake,both_delays,lambda_over_d_A,2,-0.0076138997333791356,0.9440599690615548
+Bridge Brook Lake,both_delays,lambda_over_d_A,3,-0.1955275187331748,0.19162483986195117
+Bridge Brook Lake,both_delays,lambda_over_d_A,4,-1.1357474704223345,1.1356848089235054
+Bridge Brook Lake,both_delays,lambda_over_d_A,5,-0.0076138997333791356,-0.9440599690615548
+Bridge Brook Lake,both_delays,lambda_over_d_A,6,-0.1955275187331748,-0.19162483986195117
+Bridge Brook Lake,both_delays,lambda_over_d_A,7,-0.8735305941825531,-1.0138107108278591
+Bridge Brook Lake,both_delays,lambda_over_d_A,8,-0.4260197215932787,0.8942351439321412
+Bridge Brook Lake,both_delays,lambda_over_d_A,9,-0.039338573113056365,0.11957556689571815
+Bridge Brook Lake,both_delays,lambda_over_d_A,10,-0.8735305941825531,1.0138107108278591
+Bridge Brook Lake,both_delays,lambda_over_d_A,11,-0.4260197215932787,-0.8942351439321412
+Bridge Brook Lake,both_delays,lambda_over_d_A,12,-0.039338573113056365,-0.11957556689571815
+Bridge Brook Lake,both_delays,lambda_over_d_A,13,-0.7640614471286677,-0.9740899100036585
+Bridge Brook Lake,both_delays,lambda_over_d_A,14,-0.5618842998980551,0.9182985409325435
+Bridge Brook Lake,both_delays,lambda_over_d_A,15,-0.01294314186216697,0.05579136907111546
+Bridge Brook Lake,both_delays,lambda_over_d_A,16,-0.7640614471286677,0.9740899100036585
+Bridge Brook Lake,both_delays,lambda_over_d_A,17,-0.5618842998980551,-0.9182985409325435
+Bridge Brook Lake,both_delays,lambda_over_d_A,18,-0.01294314186216697,-0.05579136907111546
+Bridge Brook Lake,both_delays,lambda_over_d_A,19,-0.700670524323115,-0.9514557296050352
+Bridge Brook Lake,both_delays,lambda_over_d_A,20,-0.6325191809565142,0.9324436057770438
+Bridge Brook Lake,both_delays,lambda_over_d_A,21,-0.0056991836092610566,0.01901212382799126
+Bridge Brook Lake,both_delays,lambda_over_d_A,22,-0.700670524323115,0.9514557296050352
+Bridge Brook Lake,both_delays,lambda_over_d_A,23,-0.6325191809565142,-0.9324436057770438
+Bridge Brook Lake,both_delays,lambda_over_d_A,24,-0.0056991836092610566,-0.01901212382799126
+Bridge Brook Lake,both_delays,lambda_over_d_A,25,-0.6802738772814609,-0.9471975958691254
+Bridge Brook Lake,both_delays,lambda_over_d_A,26,-0.652653647238403,0.9395112438526334
+Bridge Brook Lake,both_delays,lambda_over_d_A,27,-0.005961364369025948,0.007686352016492067
+Bridge Brook Lake,both_delays,lambda_over_d_A,28,-0.6802738772814609,0.9471975958691254
+Bridge Brook Lake,both_delays,lambda_over_d_A,29,-0.652653647238403,-0.9395112438526334
+Bridge Brook Lake,both_delays,lambda_over_d_A,30,-0.005961364369025948,-0.007686352016492067
+Bridge Brook Lake,both_delays,lambda_over_d_A,31,-0.6680477663927685,0.9378750560901453
+Bridge Brook Lake,both_delays,lambda_over_d_A,32,-0.6680477663927682,-0.9378750560901449
+Bridge Brook Lake,both_delays,lambda_over_d_A,33,-0.0027933561033540396,0.0
+Bridge Brook Lake,both_delays,lambda_over_d_A,34,-0.6709884929111185,-0.9440011476050117
+Bridge Brook Lake,both_delays,lambda_over_d_A,35,-0.6623417302948578,0.9415921746024393
+Bridge Brook Lake,both_delays,lambda_over_d_A,36,-0.005558665682912903,0.0024089730025724713
+Bridge Brook Lake,both_delays,lambda_over_d_A,37,-0.6709884929111185,0.9440011476050117
+Bridge Brook Lake,both_delays,lambda_over_d_A,38,-0.6623417302948578,-0.9415921746024393
+Bridge Brook Lake,both_delays,lambda_over_d_A,39,-0.005558665682912903,-0.0024089730025724713
+Bridge Brook Lake,both_delays,lambda_over_d_A,40,-0.6702549337960604,-0.9438254937497791
+Bridge Brook Lake,both_delays,lambda_over_d_A,41,-0.6630632793737701,0.9418220126656413
+Bridge Brook Lake,both_delays,lambda_over_d_A,42,-0.005570675719057495,0.0020034810841376488
+Bridge Brook Lake,both_delays,lambda_over_d_A,43,-0.6702549337960604,0.9438254937497791
+Bridge Brook Lake,both_delays,lambda_over_d_A,44,-0.6630632793737701,-0.9418220126656413
+Bridge Brook Lake,both_delays,lambda_over_d_A,45,-0.005570675719057495,-0.0020034810841376488
+Bridge Brook Lake,both_delays,lambda_over_d_A,46,-0.6692039245387875,-0.9435151913223773
+Bridge Brook Lake,both_delays,lambda_over_d_A,47,-0.6641265750746297,0.9421006767292339
+Bridge Brook Lake,both_delays,lambda_over_d_A,48,-0.005558389275471748,0.001414514593142973
+Bridge Brook Lake,both_delays,lambda_over_d_A,49,-0.6692039245387875,0.9435151913223773
+Bridge Brook Lake,both_delays,lambda_over_d_A,50,-0.6641265750746297,-0.9421006767292339
+Bridge Brook Lake,both_delays,lambda_over_d_A,51,-0.005558389275471748,-0.001414514593142973
+Bridge Brook Lake,both_delays,lambda_over_d_A,52,-0.6688632108005079,-0.9434654542545791
+Bridge Brook Lake,both_delays,lambda_over_d_A,53,-0.6644446789130309,0.9422345807602445
+Bridge Brook Lake,both_delays,lambda_over_d_A,54,-0.0055809991753475625,0.0012308734943345166
+Bridge Brook Lake,both_delays,lambda_over_d_A,55,-0.6688632108005079,0.9434654542545791
+Bridge Brook Lake,both_delays,lambda_over_d_A,56,-0.6644446789130309,-0.9422345807602445
+Bridge Brook Lake,both_delays,lambda_over_d_A,57,-0.0055809991753475625,-0.0012308734943345166
+Bridge Brook Lake,both_delays,lambda_over_d_A,58,-0.6673977286044024,-0.9430131779721284
+Bridge Brook Lake,both_delays,lambda_over_d_A,59,-0.6659350970899302,0.9426056994547553
+Bridge Brook Lake,both_delays,lambda_over_d_A,60,-0.005556063194556517,0.00040747851737319546
+Bridge Brook Lake,both_delays,lambda_over_d_A,61,-0.6673977286044024,0.9430131779721284
+Bridge Brook Lake,both_delays,lambda_over_d_A,62,-0.6659350970899302,-0.9426056994547553
+Bridge Brook Lake,both_delays,lambda_over_d_A,63,-0.005556063194556517,-0.00040747851737319546
+Bridge Brook Lake,both_delays,lambda_over_d_A,64,-0.6671729096463561,-0.9429501474250167
+Bridge Brook Lake,both_delays,lambda_over_d_A,65,-0.6661602600505563,0.9426680303919482
+Bridge Brook Lake,both_delays,lambda_over_d_A,66,-0.005555719191974958,0.00028211703306859097
+Bridge Brook Lake,both_delays,lambda_over_d_A,67,-0.6671729096463561,0.9429501474250167
+Bridge Brook Lake,both_delays,lambda_over_d_A,68,-0.6661602600505563,-0.9426680303919482
+Bridge Brook Lake,both_delays,lambda_over_d_A,69,-0.005555719191974958,-0.00028211703306859097
+Bridge Brook Lake,both_delays,lambda_over_d_A,70,-0.6667551578400182,0.9424915024469207
+Bridge Brook Lake,both_delays,lambda_over_d_A,71,-0.6667551578400182,-0.9424915024469207
+Bridge Brook Lake,both_delays,lambda_over_d_A,72,-0.00537857320885221,0.0
+Bridge Brook Lake,both_delays,lambda_over_d_A,73,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,74,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,75,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,76,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,77,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,78,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,79,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,80,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,81,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,82,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,83,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,84,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,85,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,86,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,87,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,88,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,89,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,90,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,91,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,92,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,93,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,94,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,95,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,96,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,97,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,98,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,99,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,100,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,101,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,102,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,103,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,104,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,105,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,106,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,107,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,108,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,109,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,110,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,111,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,112,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,113,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,114,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,115,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,116,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,117,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,118,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,119,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,120,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,121,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,122,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,123,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,124,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,125,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,126,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,127,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,128,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,129,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,130,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,131,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,132,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,133,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,134,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,135,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,136,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,137,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,138,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,139,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,140,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,141,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,142,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,143,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,144,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,145,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,146,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,147,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,148,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,149,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,150,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,151,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,152,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,153,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,154,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,155,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,156,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,157,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,158,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,159,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,160,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,161,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,162,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,163,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,164,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,165,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,166,-0.6666666666666666,-0.9428090415820634
+Bridge Brook Lake,both_delays,lambda_over_d_A,167,-0.6666666666666667,0.9428090415820636
+Bridge Brook Lake,both_delays,lambda_over_d_A,168,-0.6666666666666666,-0.9428090415820634
+SEW09,coupling_B,original,1,-10.305949063130754,621.8331399163236
+SEW09,coupling_B,original,2,-10.305949063130754,-621.8331399163236
+SEW09,coupling_B,original,3,-0.2020824671573962,462.9702597964427
+SEW09,coupling_B,original,4,-0.2020824671573962,-462.9702597964427
+SEW09,coupling_B,original,5,-1.625556437338897,365.78622617960445
+SEW09,coupling_B,original,6,-1.625556437338897,-365.78622617960445
+SEW09,coupling_B,original,7,-1.933242098572805,197.7907834219679
+SEW09,coupling_B,original,8,-1.933242098572805,-197.7907834219679
+SEW09,coupling_B,original,9,1.989907061602608,137.91529566830545
+SEW09,coupling_B,original,10,1.989907061602608,-137.91529566830545
+SEW09,coupling_B,original,11,0.18704985969075238,118.17127562120011
+SEW09,coupling_B,original,12,0.18704985969075238,-118.17127562120011
+SEW09,coupling_B,original,13,1.8867816027866944,83.5222435379759
+SEW09,coupling_B,original,14,1.8867816027866944,-83.5222435379759
+SEW09,coupling_B,original,15,0.40062855073144554,74.94683377343549
+SEW09,coupling_B,original,16,0.40062855073144554,-74.94683377343549
+SEW09,coupling_B,original,17,0.30486811945342396,60.10750524130631
+SEW09,coupling_B,original,18,0.30486811945342396,-60.10750524130631
+SEW09,coupling_B,original,19,1.3694330416255838,45.17759974664727
+SEW09,coupling_B,original,20,1.3694330416255838,-45.17759974664727
+SEW09,coupling_B,original,21,0.6918336837752959,40.299311026330514
+SEW09,coupling_B,original,22,0.6918336837752959,-40.299311026330514
+SEW09,coupling_B,original,23,0.6199105995537106,27.716014150097486
+SEW09,coupling_B,original,24,0.6199105995537106,-27.716014150097486
+SEW09,coupling_B,original,25,0.6228871540520102,24.326307625082553
+SEW09,coupling_B,original,26,0.6228871540520102,-24.326307625082553
+SEW09,coupling_B,original,27,0.3595796046546571,20.093781862153826
+SEW09,coupling_B,original,28,0.3595796046546571,-20.093781862153826
+SEW09,coupling_B,original,29,0.2376782583270387,14.904712373037864
+SEW09,coupling_B,original,30,0.2376782583270387,-14.904712373037864
+SEW09,coupling_B,original,31,0.4651713182080066,10.13376710279978
+SEW09,coupling_B,original,32,0.4651713182080066,-10.13376710279978
+SEW09,coupling_B,original,33,0.0988960478804104,7.633415141506457
+SEW09,coupling_B,original,34,0.0988960478804104,-7.633415141506457
+SEW09,coupling_B,original,35,0.3951260899384753,6.0556209479347824
+SEW09,coupling_B,original,36,0.3951260899384753,-6.0556209479347824
+SEW09,coupling_B,original,37,0.22355757805862342,5.026160687828918
+SEW09,coupling_B,original,38,0.22355757805862342,-5.026160687828918
+SEW09,coupling_B,original,39,0.4361009873014502,3.8430944077977283
+SEW09,coupling_B,original,40,0.4361009873014502,-3.8430944077977283
+SEW09,coupling_B,original,41,3.5330914774629165,0.0
+SEW09,coupling_B,original,42,0.20610554087973326,3.1939671766748754
+SEW09,coupling_B,original,43,0.20610554087973326,-3.1939671766748754
+SEW09,coupling_B,original,44,0.2272558514023803,2.381443490571504
+SEW09,coupling_B,original,45,0.2272558514023803,-2.381443490571504
+SEW09,coupling_B,original,46,0.10573835368559197,1.5585860785769048
+SEW09,coupling_B,original,47,0.10573835368559197,-1.5585860785769048
+SEW09,coupling_B,original,48,1.6045533679970279,0.0
+SEW09,coupling_B,original,49,0.13317509206727446,1.0466172242445748
+SEW09,coupling_B,original,50,0.13317509206727446,-1.0466172242445748
+SEW09,coupling_B,original,51,0.2668691894431513,0.7915994160426018
+SEW09,coupling_B,original,52,0.2668691894431513,-0.7915994160426018
+SEW09,coupling_B,original,53,0.013616297829317794,0.4220834870204711
+SEW09,coupling_B,original,54,0.013616297829317794,-0.4220834870204711
+SEW09,coupling_B,original,55,0.4076916099766886,0.0
+SEW09,coupling_B,original,56,0.02384178901223401,0.23613127922289115
+SEW09,coupling_B,original,57,0.02384178901223401,-0.23613127922289115
+SEW09,coupling_B,original,58,0.012557797935313164,0.07887946042796454
+SEW09,coupling_B,original,59,0.012557797935313164,-0.07887946042796454
+SEW09,coupling_B,original,60,0.018568316261598928,0.0
+SEW09,coupling_B,original,61,0.012616420910987552,0.0
+SEW09,coupling_B,original,62,3.279727435658052e-16,9.674123963253574e-16
+SEW09,coupling_B,original,63,3.279727435658052e-16,-9.674123963253574e-16
+SEW09,coupling_B,original,64,-4.812352774689287e-16,6.438516299216161e-17
+SEW09,coupling_B,original,65,-4.812352774689287e-16,-6.438516299216161e-17
+SEW09,coupling_B,original,66,-1.1879398040714714e-16,1.3656140109581194e-17
+SEW09,coupling_B,original,67,-1.1879398040714714e-16,-1.3656140109581194e-17
+SEW09,coupling_B,original,68,-6.07338182954074e-17,0.0
+SEW09,coupling_B,original,69,-3.4658652408248303e-18,0.0
+SEW09,coupling_B,original,70,4.3909313420056525e-33,0.0
+SEW09,coupling_B,original,71,0.0,0.0
+SEW09,coupling_B,original,72,0.0,0.0
+SEW09,coupling_B,original,73,0.0,0.0
+SEW09,coupling_B,original,74,0.0,0.0
+SEW09,coupling_B,original,75,0.0,0.0
+SEW09,no_delay,lambda_over_d_A,1,-9.833955406403103,352.00511726509654
+SEW09,no_delay,lambda_over_d_A,2,-9.833955406403103,-352.00511726509654
+SEW09,no_delay,lambda_over_d_A,3,-4.114394132417148,262.0765767032433
+SEW09,no_delay,lambda_over_d_A,4,-4.114394132417148,-262.0765767032433
+SEW09,no_delay,lambda_over_d_A,5,-4.92018927203447,207.06298068583973
+SEW09,no_delay,lambda_over_d_A,6,-4.92018927203447,-207.06298068583973
+SEW09,no_delay,lambda_over_d_A,7,-5.094362889217377,111.96471117923036
+SEW09,no_delay,lambda_over_d_A,8,-5.094362889217377,-111.96471117923036
+SEW09,no_delay,lambda_over_d_A,9,-2.8735604077641694,78.07060561440161
+SEW09,no_delay,lambda_over_d_A,10,-2.8735604077641694,-78.07060561440161
+SEW09,no_delay,lambda_over_d_A,11,-3.894115473157762,66.89398017288696
+SEW09,no_delay,lambda_over_d_A,12,-3.894115473157762,-66.89398017288696
+SEW09,no_delay,lambda_over_d_A,13,-2.9319373048661754,47.2799779291039
+SEW09,no_delay,lambda_over_d_A,14,-2.9319373048661754,-47.2799779291039
+SEW09,no_delay,lambda_over_d_A,15,-3.7732135987494253,42.425640123676715
+SEW09,no_delay,lambda_over_d_A,16,-3.7732135987494253,-42.425640123676715
+SEW09,no_delay,lambda_over_d_A,17,-3.8274213269607458,34.02544520838108
+SEW09,no_delay,lambda_over_d_A,18,-3.8274213269607458,-34.02544520838108
+SEW09,no_delay,lambda_over_d_A,19,-3.2247961591931595,25.573976804636217
+SEW09,no_delay,lambda_over_d_A,20,-3.2247961591931595,-25.573976804636217
+SEW09,no_delay,lambda_over_d_A,21,-3.6083692210131533,22.812492279576702
+SEW09,no_delay,lambda_over_d_A,22,-3.6083692210131533,-22.812492279576702
+SEW09,no_delay,lambda_over_d_A,23,-3.64908318762306,15.68938383106917
+SEW09,no_delay,lambda_over_d_A,24,-3.64908318762306,-15.68938383106917
+SEW09,no_delay,lambda_over_d_A,25,-3.6473982301192494,13.770550680760222
+SEW09,no_delay,lambda_over_d_A,26,-3.6473982301192494,-13.770550680760222
+SEW09,no_delay,lambda_over_d_A,27,-3.796450441802391,11.374617379894731
+SEW09,no_delay,lambda_over_d_A,28,-3.796450441802391,-11.374617379894731
+SEW09,no_delay,lambda_over_d_A,29,-3.8654559272845583,8.437207170045205
+SEW09,no_delay,lambda_over_d_A,30,-3.8654559272845583,-8.437207170045205
+SEW09,no_delay,lambda_over_d_A,31,-3.736677455890815,5.73648724774981
+SEW09,no_delay,lambda_over_d_A,32,-3.736677455890815,-5.73648724774981
+SEW09,no_delay,lambda_over_d_A,33,-3.944017272968303,4.321096801596514
+SEW09,no_delay,lambda_over_d_A,34,-3.944017272968303,-4.321096801596514
+SEW09,no_delay,lambda_over_d_A,35,-3.7763284124065692,3.427944612565352
+SEW09,no_delay,lambda_over_d_A,36,-3.7763284124065692,-3.427944612565352
+SEW09,no_delay,lambda_over_d_A,37,-3.873449312317745,2.845191368460214
+SEW09,no_delay,lambda_over_d_A,38,-3.873449312317745,-2.845191368460214
+SEW09,no_delay,lambda_over_d_A,39,-3.7531334865891384,2.1754853687272324
+SEW09,no_delay,lambda_over_d_A,40,-3.7531334865891384,-2.1754853687272324
+SEW09,no_delay,lambda_over_d_A,41,-2.0,0.0
+SEW09,no_delay,lambda_over_d_A,42,-3.883328500156619,1.808029708287336
+SEW09,no_delay,lambda_over_d_A,43,-3.883328500156619,-1.808029708287336
+SEW09,no_delay,lambda_over_d_A,44,-3.8713558067477094,1.3480791571700816
+SEW09,no_delay,lambda_over_d_A,45,-3.8713558067477094,-1.3480791571700816
+SEW09,no_delay,lambda_over_d_A,46,-3.9401440045580016,0.8822789268372481
+SEW09,no_delay,lambda_over_d_A,47,-3.9401440045580016,-0.8822789268372481
+SEW09,no_delay,lambda_over_d_A,48,-3.091700071604574,0.0
+SEW09,no_delay,lambda_over_d_A,49,-3.9246127121718875,0.5924653980350046
+SEW09,no_delay,lambda_over_d_A,50,-3.9246127121718875,-0.5924653980350046
+SEW09,no_delay,lambda_over_d_A,51,-3.848931627643682,0.44810581389816867
+SEW09,no_delay,lambda_over_d_A,52,-3.848931627643682,-0.44810581389816867
+SEW09,no_delay,lambda_over_d_A,53,-3.992292134004356,0.23893153614214693
+SEW09,no_delay,lambda_over_d_A,54,-3.992292134004356,-0.23893153614214693
+SEW09,no_delay,lambda_over_d_A,55,-3.7692153670080186,0.0
+SEW09,no_delay,lambda_over_d_A,56,-3.9865037239118672,0.13366836422387512
+SEW09,no_delay,lambda_over_d_A,57,-3.9865037239118672,-0.13366836422387512
+SEW09,no_delay,lambda_over_d_A,58,-3.9928913259023053,0.04465180759180751
+SEW09,no_delay,lambda_over_d_A,59,-3.9928913259023053,-0.04465180759180751
+SEW09,no_delay,lambda_over_d_A,60,-3.989488912823207,0.0
+SEW09,no_delay,lambda_over_d_A,61,-3.992858140814374,0.0
+SEW09,no_delay,lambda_over_d_A,62,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,63,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,64,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,65,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,66,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,67,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,68,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,69,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,70,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,71,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,72,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,73,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,74,-4.0,0.0
+SEW09,no_delay,lambda_over_d_A,75,-4.0,0.0
+SEW09,self_delay_only,lambda_over_d_A,1,-6.833902962093987,352.00795714147387
+SEW09,self_delay_only,lambda_over_d_A,2,-0.3333857776424841,-0.00283987637732563
+SEW09,self_delay_only,lambda_over_d_A,3,-6.833902962093987,-352.00795714147387
+SEW09,self_delay_only,lambda_over_d_A,4,-0.3333857776424841,0.00283987637732563
+SEW09,self_delay_only,lambda_over_d_A,5,-1.1143827612352766,262.0803922924593
+SEW09,self_delay_only,lambda_over_d_A,6,-0.3333447045150847,-0.003815589215957459
+SEW09,self_delay_only,lambda_over_d_A,7,-1.1143827612352766,-262.0803922924593
+SEW09,self_delay_only,lambda_over_d_A,8,-0.3333447045150847,0.003815589215957459
+SEW09,self_delay_only,lambda_over_d_A,9,-1.9201522656471184,207.06780973811402
+SEW09,self_delay_only,lambda_over_d_A,10,-0.3333703397206795,-0.004829052274366537
+SEW09,self_delay_only,lambda_over_d_A,11,-1.9201522656471184,-207.06780973811402
+SEW09,self_delay_only,lambda_over_d_A,12,-0.3333703397206795,0.004829052274366537
+SEW09,self_delay_only,lambda_over_d_A,13,-2.0942224808346026,111.97363964453325
+SEW09,self_delay_only,lambda_over_d_A,14,-0.33347374171610605,-0.008928465302872451
+SEW09,self_delay_only,lambda_over_d_A,15,-2.0942224808346026,-111.97363964453325
+SEW09,self_delay_only,lambda_over_d_A,16,-0.33347374171610605,0.008928465302872451
+SEW09,self_delay_only,lambda_over_d_A,17,0.1263641977551373,78.08341198794353
+SEW09,self_delay_only,lambda_over_d_A,18,-0.33325793885261673,-0.01280637354189591
+SEW09,self_delay_only,lambda_over_d_A,19,0.1263641977551373,-78.08341198794353
+SEW09,self_delay_only,lambda_over_d_A,20,-0.33325793885261673,0.01280637354189591
+SEW09,self_delay_only,lambda_over_d_A,21,-0.8939902459819393,66.90892481283319
+SEW09,self_delay_only,lambda_over_d_A,22,-0.333458560509175,-0.014944639946245645
+SEW09,self_delay_only,lambda_over_d_A,23,-0.8939902459819393,-66.90892481283319
+SEW09,self_delay_only,lambda_over_d_A,24,-0.333458560509175,0.014944639946245645
+SEW09,self_delay_only,lambda_over_d_A,25,0.06788338494303048,47.30111755770853
+SEW09,self_delay_only,lambda_over_d_A,26,-0.3331540231425332,-0.021139628604625618
+SEW09,self_delay_only,lambda_over_d_A,27,0.06788338494303048,-47.30111755770853
+SEW09,self_delay_only,lambda_over_d_A,28,-0.3331540231425332,0.021139628604625618
+SEW09,self_delay_only,lambda_over_d_A,29,-0.7729696446876773,42.44919516977211
+SEW09,self_delay_only,lambda_over_d_A,30,-0.3335772873950709,-0.023555046095389283
+SEW09,self_delay_only,lambda_over_d_A,31,-0.7729696446876773,-42.44919516977211
+SEW09,self_delay_only,lambda_over_d_A,32,-0.3335772873950709,0.023555046095389283
+SEW09,self_delay_only,lambda_over_d_A,33,-0.8269957461349833,34.054803472261746
+SEW09,self_delay_only,lambda_over_d_A,34,-0.3337589141590985,-0.029358263880661033
+SEW09,self_delay_only,lambda_over_d_A,35,-0.8269957461349833,-34.054803472261746
+SEW09,self_delay_only,lambda_over_d_A,36,-0.3337589141590985,0.029358263880661033
+SEW09,self_delay_only,lambda_over_d_A,37,-0.2249613506978143,25.613018750749646
+SEW09,self_delay_only,lambda_over_d_A,38,-0.33316814182867555,-0.039041946113433354
+SEW09,self_delay_only,lambda_over_d_A,39,-0.2249613506978143,-25.613018750749646
+SEW09,self_delay_only,lambda_over_d_A,40,-0.33316814182867555,0.039041946113433354
+SEW09,self_delay_only,lambda_over_d_A,41,-0.6078438249452773,22.85623770199938
+SEW09,self_delay_only,lambda_over_d_A,42,-0.3338587294012072,-0.04374542242267871
+SEW09,self_delay_only,lambda_over_d_A,43,-0.6078438249452773,-22.85623770199938
+SEW09,self_delay_only,lambda_over_d_A,44,-0.3338587294012072,0.04374542242267871
+SEW09,self_delay_only,lambda_over_d_A,45,-0.6478163920820013,15.752839161502955
+SEW09,self_delay_only,lambda_over_d_A,46,-0.3346001288743868,-0.06345533043378516
+SEW09,self_delay_only,lambda_over_d_A,47,-0.6478163920820013,-15.752839161502955
+SEW09,self_delay_only,lambda_over_d_A,48,-0.3346001288743868,0.06345533043378516
+SEW09,self_delay_only,lambda_over_d_A,49,-0.6457685819626633,13.842753860168685
+SEW09,self_delay_only,lambda_over_d_A,50,-0.3349629814899204,-0.07220317940846772
+SEW09,self_delay_only,lambda_over_d_A,51,-0.6457685819626633,-13.842753860168685
+SEW09,self_delay_only,lambda_over_d_A,52,-0.3349629814899204,0.07220317940846772
+SEW09,self_delay_only,lambda_over_d_A,53,-0.7929573899984081,11.4617242139732
+SEW09,self_delay_only,lambda_over_d_A,54,-0.3368263851373182,-0.08710683407846705
+SEW09,self_delay_only,lambda_over_d_A,55,-0.7929573899984081,-11.4617242139732
+SEW09,self_delay_only,lambda_over_d_A,56,-0.3368263851373182,0.08710683407846705
+SEW09,self_delay_only,lambda_over_d_A,57,-0.8583076803668188,8.553677236220178
+SEW09,self_delay_only,lambda_over_d_A,58,-0.3404815802510733,-0.11647006617497313
+SEW09,self_delay_only,lambda_over_d_A,59,-0.8583076803668188,-8.553677236220178
+SEW09,self_delay_only,lambda_over_d_A,60,-0.3404815802510733,0.11647006617497313
+SEW09,self_delay_only,lambda_over_d_A,61,-0.7254808725891531,5.905089153912482
+SEW09,self_delay_only,lambda_over_d_A,62,-0.34452991663499727,-0.16860190616267448
+SEW09,self_delay_only,lambda_over_d_A,63,-0.7254808725891531,-5.905089153912482
+SEW09,self_delay_only,lambda_over_d_A,64,-0.34452991663499727,0.16860190616267448
+SEW09,self_delay_only,lambda_over_d_A,65,-0.9161730049228316,4.53788738549283
+SEW09,self_delay_only,lambda_over_d_A,66,-0.36117760137880467,-0.21679058389631808
+SEW09,self_delay_only,lambda_over_d_A,67,-0.9161730049228316,-4.53788738549283
+SEW09,self_delay_only,lambda_over_d_A,68,-0.36117760137880467,0.21679058389631808
+SEW09,self_delay_only,lambda_over_d_A,69,-0.7464474755179218,3.695223635391007
+SEW09,self_delay_only,lambda_over_d_A,70,-0.36321427022198044,-0.26727902282565547
+SEW09,self_delay_only,lambda_over_d_A,71,-0.7464474755179218,-3.695223635391007
+SEW09,self_delay_only,lambda_over_d_A,72,-0.36321427022198044,0.26727902282565547
+SEW09,self_delay_only,lambda_over_d_A,73,-0.8251979950564365,3.154659586904514
+SEW09,self_delay_only,lambda_over_d_A,74,-0.3815846505946414,-0.30946821844430034
+SEW09,self_delay_only,lambda_over_d_A,75,-0.8251979950564365,-3.154659586904514
+SEW09,self_delay_only,lambda_over_d_A,76,-0.3815846505946414,0.30946821844430034
+SEW09,self_delay_only,lambda_over_d_A,77,-0.6984678354838949,2.5585328910503207
+SEW09,self_delay_only,lambda_over_d_A,78,-0.3879989844385768,-0.3830475223230875
+SEW09,self_delay_only,lambda_over_d_A,79,-0.6984678354838949,-2.5585328910503207
+SEW09,self_delay_only,lambda_over_d_A,80,-0.3879989844385768,0.3830475223230875
+SEW09,self_delay_only,lambda_over_d_A,81,0.33333333333333304,0.7453559924999298
+SEW09,self_delay_only,lambda_over_d_A,82,0.33333333333333304,-0.7453559924999299
+SEW09,self_delay_only,lambda_over_d_A,83,-0.7948541044139925,2.236835204066479
+SEW09,self_delay_only,lambda_over_d_A,84,-0.42180772907595904,-0.42880549577914323
+SEW09,self_delay_only,lambda_over_d_A,85,-0.7948541044139925,-2.236835204066479
+SEW09,self_delay_only,lambda_over_d_A,86,-0.42180772907595904,0.42880549577914323
+SEW09,self_delay_only,lambda_over_d_A,87,-0.7552991290522002,1.8595172903733421
+SEW09,self_delay_only,lambda_over_d_A,88,-0.44939001102884246,-0.51143813320326
+SEW09,self_delay_only,lambda_over_d_A,89,-0.7552991290522002,-1.8595172903733421
+SEW09,self_delay_only,lambda_over_d_A,90,-0.44939001102884246,0.51143813320326
+SEW09,self_delay_only,lambda_over_d_A,91,-0.7632905450838954,1.498761610435857
+SEW09,self_delay_only,lambda_over_d_A,92,-0.5101867928074384,-0.6164826835986101
+SEW09,self_delay_only,lambda_over_d_A,93,-0.7632905450838954,-1.498761610435857
+SEW09,self_delay_only,lambda_over_d_A,94,-0.5101867928074384,0.6164826835986101
+SEW09,self_delay_only,lambda_over_d_A,95,-0.21251670246895393,0.9926748418825673
+SEW09,self_delay_only,lambda_over_d_A,96,-0.21251670246895388,-0.9926748418825674
+SEW09,self_delay_only,lambda_over_d_A,97,-0.7162046571899436,1.3002049815302594
+SEW09,self_delay_only,lambda_over_d_A,98,-0.5417413883152764,-0.7077395834952553
+SEW09,self_delay_only,lambda_over_d_A,99,-0.7162046571899436,-1.3002049815302594
+SEW09,self_delay_only,lambda_over_d_A,100,-0.5417413883152764,0.7077395834952553
+SEW09,self_delay_only,lambda_over_d_A,101,-0.6492687652611346,1.2175915989211505
+SEW09,self_delay_only,lambda_over_d_A,102,-0.5329961957158804,-0.7694857850229819
+SEW09,self_delay_only,lambda_over_d_A,103,-0.6492687652611346,-1.2175915989211505
+SEW09,self_delay_only,lambda_over_d_A,104,-0.5329961957158804,0.7694857850229819
+SEW09,self_delay_only,lambda_over_d_A,105,-0.7041333609259728,1.0720531859662954
+SEW09,self_delay_only,lambda_over_d_A,106,-0.6214921064117167,-0.8331216498241483
+SEW09,self_delay_only,lambda_over_d_A,107,-0.7041333609259728,-1.0720531859662954
+SEW09,self_delay_only,lambda_over_d_A,108,-0.6214921064117167,0.8331216498241483
+SEW09,self_delay_only,lambda_over_d_A,109,-0.5512743501706758,0.9759619424854155
+SEW09,self_delay_only,lambda_over_d_A,110,-0.5512743501706758,-0.9759619424854151
+SEW09,self_delay_only,lambda_over_d_A,111,-0.6829475213676119,1.0146417852800553
+SEW09,self_delay_only,lambda_over_d_A,112,-0.6368895358775885,-0.8809734210561805
+SEW09,self_delay_only,lambda_over_d_A,113,-0.6829475213676119,-1.0146417852800553
+SEW09,self_delay_only,lambda_over_d_A,114,-0.6368895358775885,0.8809734210561805
+SEW09,self_delay_only,lambda_over_d_A,115,-0.6709087828595044,0.9666802039783353
+SEW09,self_delay_only,lambda_over_d_A,116,-0.6553158763761338,-0.9220283963865283
+SEW09,self_delay_only,lambda_over_d_A,117,-0.6709087828595044,-0.9666802039783353
+SEW09,self_delay_only,lambda_over_d_A,118,-0.6553158763761338,0.9220283963865283
+SEW09,self_delay_only,lambda_over_d_A,119,-0.6614111230782698,0.9446507099854828
+SEW09,self_delay_only,lambda_over_d_A,120,-0.6614111230782699,-0.9446507099854828
+SEW09,self_delay_only,lambda_over_d_A,121,-0.6630957370738539,0.9440639581507569
+SEW09,self_delay_only,lambda_over_d_A,122,-0.6630957370738538,-0.944063958150757
+SEW09,self_delay_only,lambda_over_d_A,123,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,124,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,125,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,126,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,127,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,128,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,129,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,130,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,131,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,132,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,133,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,134,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,135,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,136,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,137,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,138,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,139,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,140,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,141,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,142,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,143,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,144,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,145,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,146,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,147,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,148,-0.6666666666666666,-0.9428090415820634
+SEW09,self_delay_only,lambda_over_d_A,149,-0.6666666666666667,0.9428090415820636
+SEW09,self_delay_only,lambda_over_d_A,150,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,1,-1.1354797965394596,-1.1443878230961055
+SEW09,both_delays,lambda_over_d_A,2,-0.005505584771624425,0.9554960722918957
+SEW09,both_delays,lambda_over_d_A,3,-0.19591938059367553,0.18889175080420997
+SEW09,both_delays,lambda_over_d_A,4,-1.1354797965394596,1.1443878230961055
+SEW09,both_delays,lambda_over_d_A,5,-0.005505584771624425,-0.9554960722918957
+SEW09,both_delays,lambda_over_d_A,6,-0.19591938059367553,-0.18889175080420997
+SEW09,both_delays,lambda_over_d_A,7,-1.0330235454433938,-1.0831300007032802
+SEW09,both_delays,lambda_over_d_A,8,-0.1781602643519501,0.8912947675513652
+SEW09,both_delays,lambda_over_d_A,9,-0.1257209521094191,0.1918352331519141
+SEW09,both_delays,lambda_over_d_A,10,-1.0330235454433938,1.0831300007032802
+SEW09,both_delays,lambda_over_d_A,11,-0.1781602643519501,-0.8912947675513652
+SEW09,both_delays,lambda_over_d_A,12,-0.1257209521094191,-0.1918352331519141
+SEW09,both_delays,lambda_over_d_A,13,-0.9630902473739158,-1.051699463524513
+SEW09,both_delays,lambda_over_d_A,14,-0.294087101152545,0.8841287989918452
+SEW09,both_delays,lambda_over_d_A,15,-0.0797274133783023,0.16757066453266783
+SEW09,both_delays,lambda_over_d_A,16,-0.9630902473739158,1.051699463524513
+SEW09,both_delays,lambda_over_d_A,17,-0.294087101152545,-0.8841287989918452
+SEW09,both_delays,lambda_over_d_A,18,-0.0797274133783023,-0.16757066453266783
+SEW09,both_delays,lambda_over_d_A,19,-0.8339337166149392,-0.9991010574041678
+SEW09,both_delays,lambda_over_d_A,20,-0.4777417917393103,0.9018612330861396
+SEW09,both_delays,lambda_over_d_A,21,-0.02522925355051238,0.0972398243180287
+SEW09,both_delays,lambda_over_d_A,22,-0.8339337166149392,0.9991010574041678
+SEW09,both_delays,lambda_over_d_A,23,-0.4777417917393103,-0.9018612330861396
+SEW09,both_delays,lambda_over_d_A,24,-0.02522925355051238,-0.0972398243180287
+SEW09,both_delays,lambda_over_d_A,25,-0.786159991482446,-0.9783233083381622
+SEW09,both_delays,lambda_over_d_A,26,-0.5382410143421655,0.9093179696557894
+SEW09,both_delays,lambda_over_d_A,27,-0.012503756080150898,0.06900533868237325
+SEW09,both_delays,lambda_over_d_A,28,-0.786159991482446,0.9783233083381622
+SEW09,both_delays,lambda_over_d_A,29,-0.5382410143421655,-0.9093179696557894
+SEW09,both_delays,lambda_over_d_A,30,-0.012503756080150898,-0.06900533868237325
+SEW09,both_delays,lambda_over_d_A,31,-0.7691597522935292,-0.9742029568834022
+SEW09,both_delays,lambda_over_d_A,32,-0.5570224848786033,0.91518351478675
+SEW09,both_delays,lambda_over_d_A,33,-0.010722524732629335,0.059019442096651956
+SEW09,both_delays,lambda_over_d_A,34,-0.7691597522935292,0.9742029568834022
+SEW09,both_delays,lambda_over_d_A,35,-0.5570224848786033,-0.91518351478675
+SEW09,both_delays,lambda_over_d_A,36,-0.010722524732629335,-0.059019442096651956
+SEW09,both_delays,lambda_over_d_A,37,-0.74027209303,-0.9631181764709695
+SEW09,both_delays,lambda_over_d_A,38,-0.5904068552523235,0.9211463770450907
+SEW09,both_delays,lambda_over_d_A,39,-0.006225813622438849,0.0419717994258788
+SEW09,both_delays,lambda_over_d_A,40,-0.74027209303,0.9631181764709695
+SEW09,both_delays,lambda_over_d_A,41,-0.5904068552523235,-0.9211463770450907
+SEW09,both_delays,lambda_over_d_A,42,-0.006225813622438849,-0.0419717994258788
+SEW09,both_delays,lambda_over_d_A,43,-0.7325139001922529,-0.9620513329410569
+SEW09,both_delays,lambda_over_d_A,44,-0.5981274586919065,0.924486138854359
+SEW09,both_delays,lambda_over_d_A,45,-0.0062634030206019445,0.03756519408669753
+SEW09,both_delays,lambda_over_d_A,46,-0.7325139001922529,0.9620513329410569
+SEW09,both_delays,lambda_over_d_A,47,-0.5981274586919065,-0.924486138854359
+SEW09,both_delays,lambda_over_d_A,48,-0.0062634030206019445,-0.03756519408669753
+SEW09,both_delays,lambda_over_d_A,49,-0.7196863554250728,-0.9581331242689224
+SEW09,both_delays,lambda_over_d_A,50,-0.6119427038872702,0.9279902523709913
+SEW09,both_delays,lambda_over_d_A,51,-0.00527570259241829,0.030142871897931047
+SEW09,both_delays,lambda_over_d_A,52,-0.7196863554250728,0.9581331242689224
+SEW09,both_delays,lambda_over_d_A,53,-0.6119427038872702,-0.9279902523709913
+SEW09,both_delays,lambda_over_d_A,54,-0.00527570259241829,-0.030142871897931047
+SEW09,both_delays,lambda_over_d_A,55,-0.7069819486900648,-0.9532367918517284
+SEW09,both_delays,lambda_over_d_A,56,-0.6259906598116769,0.9305190652694728
+SEW09,both_delays,lambda_over_d_A,57,-0.003932153403020841,0.02271772658225586
+SEW09,both_delays,lambda_over_d_A,58,-0.7069819486900648,0.9532367918517284
+SEW09,both_delays,lambda_over_d_A,59,-0.6259906598116769,-0.9305190652694728
+SEW09,both_delays,lambda_over_d_A,60,-0.003932153403020841,-0.02271772658225586
+SEW09,both_delays,lambda_over_d_A,61,-0.7025363492474297,-0.9525447062876586
+SEW09,both_delays,lambda_over_d_A,62,-0.6303106937280429,0.9323052481139071
+SEW09,both_delays,lambda_over_d_A,63,-0.004057718929289645,0.020239458173751015
+SEW09,both_delays,lambda_over_d_A,64,-0.7025363492474297,0.9525447062876586
+SEW09,both_delays,lambda_over_d_A,65,-0.6303106937280429,-0.9323052481139071
+SEW09,both_delays,lambda_over_d_A,66,-0.004057718929289645,-0.020239458173751015
+SEW09,both_delays,lambda_over_d_A,67,-0.6914584313215402,-0.9493260503086077
+SEW09,both_delays,lambda_over_d_A,68,-0.6417921609198567,0.9354042504939496
+SEW09,both_delays,lambda_over_d_A,69,-0.0036541696633643397,0.013921799814658088
+SEW09,both_delays,lambda_over_d_A,70,-0.6914584313215402,0.9493260503086077
+SEW09,both_delays,lambda_over_d_A,71,-0.6417921609198567,-0.9354042504939496
+SEW09,both_delays,lambda_over_d_A,72,-0.0036541696633643397,-0.013921799814658088
+SEW09,both_delays,lambda_over_d_A,73,-0.688466791746813,-0.9484468596014226
+SEW09,both_delays,lambda_over_d_A,74,-0.6448758257425452,0.936226906152722
+SEW09,both_delays,lambda_over_d_A,75,-0.00356214441540342,0.012219953448700386
+SEW09,both_delays,lambda_over_d_A,76,-0.688466791746813,0.9484468596014226
+SEW09,both_delays,lambda_over_d_A,77,-0.6448758257425452,-0.936226906152722
+SEW09,both_delays,lambda_over_d_A,78,-0.00356214441540342,-0.012219953448700386
+SEW09,both_delays,lambda_over_d_A,79,-0.6846547105602614,-0.9475900454390805
+SEW09,both_delays,lambda_over_d_A,80,-0.6486521542351256,0.9375010189057711
+SEW09,both_delays,lambda_over_d_A,81,-0.0035978971093740372,0.010089026533309339
+SEW09,both_delays,lambda_over_d_A,82,-0.6846547105602614,0.9475900454390805
+SEW09,both_delays,lambda_over_d_A,83,-0.6486521542351256,-0.9375010189057711
+SEW09,both_delays,lambda_over_d_A,84,-0.0035978971093740372,-0.010089026533309339
+SEW09,both_delays,lambda_over_d_A,85,-0.6800211033178527,-0.9463694892577951
+SEW09,both_delays,lambda_over_d_A,86,-0.653317681729917,0.9388872783392372
+SEW09,both_delays,lambda_over_d_A,87,-0.0035659768569917794,0.007482210918557516
+SEW09,both_delays,lambda_over_d_A,88,-0.6800211033178527,0.9463694892577951
+SEW09,both_delays,lambda_over_d_A,89,-0.653317681729917,-0.9388872783392372
+SEW09,both_delays,lambda_over_d_A,90,-0.0035659768569917794,-0.007482210918557516
+SEW09,both_delays,lambda_over_d_A,91,-0.6758355077598193,-0.9449521222236368
+SEW09,both_delays,lambda_over_d_A,92,-0.6576787256326234,0.9398623702350469
+SEW09,both_delays,lambda_over_d_A,93,-0.0033905285123204064,0.005089751988589751
+SEW09,both_delays,lambda_over_d_A,94,-0.6758355077598193,0.9449521222236368
+SEW09,both_delays,lambda_over_d_A,95,-0.6576787256326234,-0.9398623702350469
+SEW09,both_delays,lambda_over_d_A,96,-0.0033905285123204064,-0.005089751988589751
+SEW09,both_delays,lambda_over_d_A,97,-0.6735141385822623,-0.9446444796964635
+SEW09,both_delays,lambda_over_d_A,98,-0.659838973499865,0.9408133537819514
+SEW09,both_delays,lambda_over_d_A,99,-0.003551649822634243,0.003831125914511983
+SEW09,both_delays,lambda_over_d_A,100,-0.6735141385822623,0.9446444796964635
+SEW09,both_delays,lambda_over_d_A,101,-0.659838973499865,-0.9408133537819514
+SEW09,both_delays,lambda_over_d_A,102,-0.003551649822634243,-0.003831125914511983
+SEW09,both_delays,lambda_over_d_A,103,-0.6721812348354865,-0.9439809751697412
+SEW09,both_delays,lambda_over_d_A,104,-0.6613316597229061,0.9409398658481535
+SEW09,both_delays,lambda_over_d_A,105,-0.003391867346369098,0.003041109321587502
+SEW09,both_delays,lambda_over_d_A,106,-0.6721812348354865,0.9439809751697412
+SEW09,both_delays,lambda_over_d_A,107,-0.6613316597229061,-0.9409398658481535
+SEW09,both_delays,lambda_over_d_A,108,-0.003391867346369098,-0.003041109321587502
+SEW09,both_delays,lambda_over_d_A,109,-0.6712186100206852,-0.9438740801904011
+SEW09,both_delays,lambda_over_d_A,110,-0.6622139860888939,0.9413508357838452
+SEW09,both_delays,lambda_over_d_A,111,-0.003472165795182368,0.0025232444065562167
+SEW09,both_delays,lambda_over_d_A,112,-0.6712186100206852,0.9438740801904011
+SEW09,both_delays,lambda_over_d_A,113,-0.6622139860888939,-0.9413508357838452
+SEW09,both_delays,lambda_over_d_A,114,-0.003472165795182368,-0.0025232444065562167
+SEW09,both_delays,lambda_over_d_A,115,-0.6702151301405004,-0.9433856184794133
+SEW09,both_delays,lambda_over_d_A,116,-0.6633295661953638,0.941455455645486
+SEW09,both_delays,lambda_over_d_A,117,-0.003360065568898584,0.001930162833927188
+SEW09,both_delays,lambda_over_d_A,118,-0.6702151301405004,0.9433856184794133
+SEW09,both_delays,lambda_over_d_A,119,-0.6633295661953638,-0.941455455645486
+SEW09,both_delays,lambda_over_d_A,120,-0.003360065568898584,-0.001930162833927188
+SEW09,both_delays,lambda_over_d_A,121,-0.6675563156840572,0.9396426183534727
+SEW09,both_delays,lambda_over_d_A,122,-0.6675563156840578,-0.9396426183534723
+SEW09,both_delays,lambda_over_d_A,123,-0.001792130536646964,0.0
+SEW09,both_delays,lambda_over_d_A,124,-0.6695768313297621,-0.943427602353138
+SEW09,both_delays,lambda_over_d_A,125,-0.6638547203395869,0.9418242087236849
+SEW09,both_delays,lambda_over_d_A,126,-0.0034732102354135606,0.0016033936294530152
+SEW09,both_delays,lambda_over_d_A,127,-0.6695768313297621,0.943427602353138
+SEW09,both_delays,lambda_over_d_A,128,-0.6638547203395869,-0.9418242087236849
+SEW09,both_delays,lambda_over_d_A,129,-0.0034732102354135606,-0.0016033936294530152
+SEW09,both_delays,lambda_over_d_A,130,-0.6688554807918394,-0.9432040795537473
+SEW09,both_delays,lambda_over_d_A,131,-0.664589009706076,0.9420085249827748
+SEW09,both_delays,lambda_over_d_A,132,-0.0034602714068467954,0.001195554570972467
+SEW09,both_delays,lambda_over_d_A,133,-0.6688554807918394,0.9432040795537473
+SEW09,both_delays,lambda_over_d_A,134,-0.664589009706076,-0.9420085249827748
+SEW09,both_delays,lambda_over_d_A,135,-0.0034602714068467954,-0.001195554570972467
+SEW09,both_delays,lambda_over_d_A,136,-0.6680886624439344,-0.9431058133237396
+SEW09,both_delays,lambda_over_d_A,137,-0.6652964914031438,0.9423235505401029
+SEW09,both_delays,lambda_over_d_A,138,-0.003519608057683362,0.0007822627836367177
+SEW09,both_delays,lambda_over_d_A,139,-0.6680886624439344,0.9431058133237396
+SEW09,both_delays,lambda_over_d_A,140,-0.6652964914031438,-0.9423235505401029
+SEW09,both_delays,lambda_over_d_A,141,-0.003519608057683362,-0.0007822627836367177
+SEW09,both_delays,lambda_over_d_A,142,-0.6670699068471126,0.9413714578571222
+SEW09,both_delays,lambda_over_d_A,143,-0.6670699068471122,-0.9413714578571224
+SEW09,both_delays,lambda_over_d_A,144,-0.0027649482105367366,0.0
+SEW09,both_delays,lambda_over_d_A,145,-0.6676373075590265,-0.9429525783271959
+SEW09,both_delays,lambda_over_d_A,146,-0.6657623006037972,0.942427245820089
+SEW09,both_delays,lambda_over_d_A,147,-0.003505153741937615,0.000525332507106908
+SEW09,both_delays,lambda_over_d_A,148,-0.6676373075590265,0.9429525783271959
+SEW09,both_delays,lambda_over_d_A,149,-0.6657623006037972,-0.942427245820089
+SEW09,both_delays,lambda_over_d_A,150,-0.003505153741937615,-0.000525332507106908
+SEW09,both_delays,lambda_over_d_A,151,-0.6674425844153205,-0.9427688049219906
+SEW09,both_delays,lambda_over_d_A,152,-0.6660243786240635,0.942371365951949
+SEW09,both_delays,lambda_over_d_A,153,-0.0034377988653783212,0.00039743897004108144
+SEW09,both_delays,lambda_over_d_A,154,-0.6674425844153205,0.9427688049219906
+SEW09,both_delays,lambda_over_d_A,155,-0.6660243786240635,-0.942371365951949
+SEW09,both_delays,lambda_over_d_A,156,-0.0034377988653783212,-0.00039743897004108144
+SEW09,both_delays,lambda_over_d_A,157,-0.6670481024069392,-0.9429027743567785
+SEW09,both_delays,lambda_over_d_A,158,-0.6662919723870193,0.9426909680461666
+SEW09,both_delays,lambda_over_d_A,159,-0.0035646871108036176,0.00021180631061215255
+SEW09,both_delays,lambda_over_d_A,160,-0.6670481024069392,0.9429027743567785
+SEW09,both_delays,lambda_over_d_A,161,-0.6662919723870193,-0.9426909680461666
+SEW09,both_delays,lambda_over_d_A,162,-0.0035646871108036176,-0.00021180631061215255
+SEW09,both_delays,lambda_over_d_A,163,-0.6667689985563725,0.9424438450378678
+SEW09,both_delays,lambda_over_d_A,164,-0.6667689985563724,-0.9424438450378682
+SEW09,both_delays,lambda_over_d_A,165,-0.0033667647920169316,0.0
+SEW09,both_delays,lambda_over_d_A,166,-0.6668841405929746,-0.942846942250906
+SEW09,both_delays,lambda_over_d_A,167,-0.6664611282195336,0.9427284464016137
+SEW09,both_delays,lambda_over_d_A,168,-0.0035594930922525883,0.00011849584929245048
+SEW09,both_delays,lambda_over_d_A,169,-0.6668841405929746,0.942846942250906
+SEW09,both_delays,lambda_over_d_A,170,-0.6664611282195336,-0.9427284464016137
+SEW09,both_delays,lambda_over_d_A,171,-0.0035594930922525883,-0.00011849584929245048
+SEW09,both_delays,lambda_over_d_A,172,-0.666740469058734,-0.942817585614232
+SEW09,both_delays,lambda_over_d_A,173,-0.6665991626397412,0.9427780030840316
+SEW09,both_delays,lambda_over_d_A,174,-0.003565130206288275,3.958253020004197e-05
+SEW09,both_delays,lambda_over_d_A,175,-0.666740469058734,0.942817585614232
+SEW09,both_delays,lambda_over_d_A,176,-0.6665991626397412,-0.9427780030840316
+SEW09,both_delays,lambda_over_d_A,177,-0.003565130206288275,-3.958253020004197e-05
+SEW09,both_delays,lambda_over_d_A,178,-0.6666713255222458,0.9427924097524556
+SEW09,both_delays,lambda_over_d_A,179,-0.6666713255222461,-0.9427924097524558
+SEW09,both_delays,lambda_over_d_A,180,-0.003562110860270018,0.0
+SEW09,both_delays,lambda_over_d_A,181,-0.6666698321516256,0.9427977409365198
+SEW09,both_delays,lambda_over_d_A,182,-0.6666698321516253,-0.94279774093652
+SEW09,both_delays,lambda_over_d_A,183,-0.0035650976015110095,0.0
+SEW09,both_delays,lambda_over_d_A,184,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,185,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,186,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,187,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,188,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,189,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,190,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,191,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,192,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,193,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,194,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,195,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,196,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,197,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,198,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,199,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,200,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,201,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,202,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,203,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,204,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,205,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,206,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,207,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,208,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,209,-0.6666666666666666,-0.9428090415820634
+SEW09,both_delays,lambda_over_d_A,210,-0.6666666666666667,0.9428090415820636
+SEW09,both_delays,lambda_over_d_A,211,-0.6666666666666666,-0.9428090415820634
+F1P3,coupling_B,original,1,-0.2636198427128047,59.7327330471648
+F1P3,coupling_B,original,2,-0.2636198427128047,-59.7327330471648
+F1P3,coupling_B,original,3,0.2656763211601709,29.383319801945955
+F1P3,coupling_B,original,4,0.2656763211601709,-29.383319801945955
+F1P3,coupling_B,original,5,0.0025798337025859652,18.920836530078894
+F1P3,coupling_B,original,6,0.0025798337025859652,-18.920836530078894
+F1P3,coupling_B,original,7,-0.0018175492064361892,2.653131356240022
+F1P3,coupling_B,original,8,-0.0018175492064361892,-2.653131356240022
+F1P3,coupling_B,original,9,-0.0033323993721718764,1.899380202933462
+F1P3,coupling_B,original,10,-0.0033323993721718764,-1.899380202933462
+F1P3,coupling_B,original,11,-1.6415091146360083e-06,1.6093954126287933
+F1P3,coupling_B,original,12,-1.6415091146360083e-06,-1.6093954126287933
+F1P3,coupling_B,original,13,0.0002584032478411824,1.3376572871288737
+F1P3,coupling_B,original,14,0.0002584032478411824,-1.3376572871288737
+F1P3,coupling_B,original,15,0.0002572369597410376,0.33036380931659265
+F1P3,coupling_B,original,16,0.0002572369597410376,-0.33036380931659265
+F1P3,coupling_B,original,17,-2.5026453553245566e-07,0.0017452985871267645
+F1P3,coupling_B,original,18,-2.5026453553245566e-07,-0.0017452985871267645
+F1P3,coupling_B,original,19,-1.1200528579523196e-07,9.501471342923947e-05
+F1P3,coupling_B,original,20,-1.1200528579523196e-07,-9.501471342923947e-05
+F1P3,coupling_B,original,21,-3.817841490416823e-15,0.0
+F1P3,coupling_B,original,22,1.7649883015234774e-15,0.0
+F1P3,coupling_B,original,23,-2.7604053473721263e-16,7.599027544415614e-16
+F1P3,coupling_B,original,24,-2.7604053473721263e-16,-7.599027544415614e-16
+F1P3,coupling_B,original,25,-1.9623558652509504e-16,0.0
+F1P3,coupling_B,original,26,8.953581979633944e-17,3.616286967545031e-17
+F1P3,coupling_B,original,27,8.953581979633944e-17,-3.616286967545031e-17
+F1P3,coupling_B,original,28,-2.709011705241048e-17,5.2800822231699916e-17
+F1P3,coupling_B,original,29,-2.709011705241048e-17,-5.2800822231699916e-17
+F1P3,coupling_B,original,30,1.9384488562323645e-17,0.0
+F1P3,coupling_B,original,31,-7.133994212477646e-20,0.0
+F1P3,coupling_B,original,32,-3.1192217063212604e-20,3.0511505597211617e-20
+F1P3,coupling_B,original,33,-3.1192217063212604e-20,-3.0511505597211617e-20
+F1P3,coupling_B,original,34,-1.749247001502129e-32,0.0
+F1P3,coupling_B,original,35,1.2310069247148886e-36,0.0
+F1P3,coupling_B,original,36,6.762661488010435e-36,0.0
+F1P3,coupling_B,original,37,2.43913946642827e-37,0.0
+F1P3,coupling_B,original,38,-8.094050971358168e-52,0.0
+F1P3,coupling_B,original,39,5.635789093106966e-48,0.0
+F1P3,coupling_B,original,40,-5.620165357593441e-53,2.4535022204391136e-53
+F1P3,coupling_B,original,41,-5.620165357593441e-53,-2.4535022204391136e-53
+F1P3,coupling_B,original,42,4.4096141285856985e-54,0.0
+F1P3,coupling_B,original,43,9.300385139294757e-59,0.0
+F1P3,coupling_B,original,44,4.291446365043483e-69,0.0
+F1P3,coupling_B,original,45,5.352922201405807e-70,0.0
+F1P3,coupling_B,original,46,7.146052114612921e-71,0.0
+F1P3,coupling_B,original,47,1.0874597261167933e-72,0.0
+F1P3,no_delay,lambda_over_d_A,1,-5.984518918070034,449.66546349573343
+F1P3,no_delay,lambda_over_d_A,2,-5.984518918070034,-449.66546349573343
+F1P3,no_delay,lambda_over_d_A,3,-2.0,221.19637665587322
+F1P3,no_delay,lambda_over_d_A,4,-2.0,-221.19637665587322
+F1P3,no_delay,lambda_over_d_A,5,-3.9805791220585998,142.43524938507335
+F1P3,no_delay,lambda_over_d_A,6,-3.9805791220585998,-142.43524938507335
+F1P3,no_delay,lambda_over_d_A,7,-4.013682432807705,19.972659547935415
+F1P3,no_delay,lambda_over_d_A,8,-4.013682432807705,-19.972659547935415
+F1P3,no_delay,lambda_over_d_A,9,-4.025086160163765,14.298453054748254
+F1P3,no_delay,lambda_over_d_A,10,-4.025086160163765,-14.298453054748254
+F1P3,no_delay,lambda_over_d_A,11,-4.000012357210514,12.115459937120411
+F1P3,no_delay,lambda_over_d_A,12,-4.000012357210514,-12.115459937120411
+F1P3,no_delay,lambda_over_d_A,13,-3.9980547513853493,10.069826932919828
+F1P3,no_delay,lambda_over_d_A,14,-3.9980547513853493,-10.069826932919828
+F1P3,no_delay,lambda_over_d_A,15,-3.998063531152361,2.486964648365655
+F1P3,no_delay,lambda_over_d_A,16,-3.998063531152361,-2.486964648365655
+F1P3,no_delay,lambda_over_d_A,17,-4.000001883980736,0.01313853323100299
+F1P3,no_delay,lambda_over_d_A,18,-4.000001883980736,-0.01313853323100299
+F1P3,no_delay,lambda_over_d_A,19,-4.000000843171009,0.0007152667050968159
+F1P3,no_delay,lambda_over_d_A,20,-4.000000843171009,-0.0007152667050968159
+F1P3,no_delay,lambda_over_d_A,21,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,22,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,23,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,24,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,25,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,26,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,27,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,28,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,29,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,30,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,31,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,32,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,33,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,34,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,35,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,36,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,37,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,38,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,39,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,40,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,41,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,42,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,43,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,44,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,45,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,46,-4.0,0.0
+F1P3,no_delay,lambda_over_d_A,47,-4.0,0.0
+F1P3,self_delay_only,lambda_over_d_A,1,-2.984505806958225,449.66768728291765
+F1P3,self_delay_only,lambda_over_d_A,2,-0.33334644444524336,-0.0022237871843165135
+F1P3,self_delay_only,lambda_over_d_A,3,-2.984505806958225,-449.66768728291765
+F1P3,self_delay_only,lambda_over_d_A,4,-0.33334644444524336,0.0022237871843165135
+F1P3,self_delay_only,lambda_over_d_A,5,0.9999727516433836,221.20089726895375
+F1P3,self_delay_only,lambda_over_d_A,6,-0.333306084976738,-0.004520613080445666
+F1P3,self_delay_only,lambda_over_d_A,7,0.9999727516433836,-221.20089726895375
+F1P3,self_delay_only,lambda_over_d_A,8,-0.333306084976738,0.004520613080445666
+F1P3,self_delay_only,lambda_over_d_A,9,-0.9805472242319127,142.44226962813667
+F1P3,self_delay_only,lambda_over_d_A,10,-0.3333652311600103,-0.007020243063341033
+F1P3,self_delay_only,lambda_over_d_A,11,-0.9805472242319127,-142.44226962813667
+F1P3,self_delay_only,lambda_over_d_A,12,-0.3333652311600103,0.007020243063341033
+F1P3,self_delay_only,lambda_over_d_A,13,-1.011991548630423,20.022545934553126
+F1P3,self_delay_only,lambda_over_d_A,14,-0.3350242175106131,-0.049886386617709895
+F1P3,self_delay_only,lambda_over_d_A,15,-1.011991548630423,-20.022545934553126
+F1P3,self_delay_only,lambda_over_d_A,16,-0.3350242175106131,0.049886386617709895
+F1P3,self_delay_only,lambda_over_d_A,17,-1.0217589903644022,14.367893262350519
+F1P3,self_delay_only,lambda_over_d_A,18,-0.33666050313269624,-0.069440207602266
+F1P3,self_delay_only,lambda_over_d_A,19,-1.0217589903644022,-14.367893262350519
+F1P3,self_delay_only,lambda_over_d_A,20,-0.33666050313269624,0.069440207602266
+F1P3,self_delay_only,lambda_over_d_A,21,-0.9955740550018479,12.197204958128514
+F1P3,self_delay_only,lambda_over_d_A,22,-0.33777163554199935,-0.08174502100810278
+F1P3,self_delay_only,lambda_over_d_A,23,-0.9955740550018479,-12.197204958128514
+F1P3,self_delay_only,lambda_over_d_A,24,-0.33777163554199935,0.08174502100810278
+F1P3,self_delay_only,lambda_over_d_A,25,-0.991713014582551,10.167766312985378
+F1P3,self_delay_only,lambda_over_d_A,26,-0.33967507013613085,-0.09793938006555364
+F1P3,self_delay_only,lambda_over_d_A,27,-0.991713014582551,-10.167766312985378
+F1P3,self_delay_only,lambda_over_d_A,28,-0.33967507013613085,0.09793938006555364
+F1P3,self_delay_only,lambda_over_d_A,29,-0.9268773980792746,2.8258843539392924
+F1P3,self_delay_only,lambda_over_d_A,30,-0.40451946640641956,-0.3389197055736379
+F1P3,self_delay_only,lambda_over_d_A,31,-0.9268773980792746,-2.8258843539392924
+F1P3,self_delay_only,lambda_over_d_A,32,-0.40451946640641956,0.3389197055736379
+F1P3,self_delay_only,lambda_over_d_A,33,-0.6689901391014028,0.949403722024272
+F1P3,self_delay_only,lambda_over_d_A,34,-0.6643450782126661,-0.9362651887932691
+F1P3,self_delay_only,lambda_over_d_A,35,-0.6689901391014028,-0.949403722024272
+F1P3,self_delay_only,lambda_over_d_A,36,-0.6643450782126661,0.9362651887932691
+F1P3,self_delay_only,lambda_over_d_A,37,-0.6667935309062287,0.9431666021903868
+F1P3,self_delay_only,lambda_over_d_A,38,-0.6665406455981131,-0.94245133548529
+F1P3,self_delay_only,lambda_over_d_A,39,-0.6667935309062287,-0.9431666021903868
+F1P3,self_delay_only,lambda_over_d_A,40,-0.6665406455981131,0.94245133548529
+F1P3,self_delay_only,lambda_over_d_A,41,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,42,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,43,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,44,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,45,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,46,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,47,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,48,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,49,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,50,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,51,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,52,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,53,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,54,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,55,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,56,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,57,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,58,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,59,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,60,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,61,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,62,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,63,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,64,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,65,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,66,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,67,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,68,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,69,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,70,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,71,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,72,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,73,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,74,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,75,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,76,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,77,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,78,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,79,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,80,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,81,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,82,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,83,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,84,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,85,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,86,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,87,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,88,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,89,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,90,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,91,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,92,-0.6666666666666666,-0.9428090415820634
+F1P3,self_delay_only,lambda_over_d_A,93,-0.6666666666666667,0.9428090415820636
+F1P3,self_delay_only,lambda_over_d_A,94,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,1,-1.1353366638910891,-1.1382139505672992
+F1P3,both_delays,lambda_over_d_A,2,-0.006006527999557274,0.9456502949377721
+F1P3,both_delays,lambda_over_d_A,3,-0.1947679192204653,0.19256365562952726
+F1P3,both_delays,lambda_over_d_A,4,-1.1353366638910891,1.1382139505672992
+F1P3,both_delays,lambda_over_d_A,5,-0.006006527999557274,-0.9456502949377721
+F1P3,both_delays,lambda_over_d_A,6,-0.1947679192204653,-0.19256365562952726
+F1P3,both_delays,lambda_over_d_A,7,-0.9181908585060674,-1.028432369639727
+F1P3,both_delays,lambda_over_d_A,8,-0.36525290941927585,0.8819921647762913
+F1P3,both_delays,lambda_over_d_A,9,-0.05266734318576843,0.14644020486343612
+F1P3,both_delays,lambda_over_d_A,10,-0.9181908585060674,1.028432369639727
+F1P3,both_delays,lambda_over_d_A,11,-0.36525290941927585,-0.8819921647762913
+F1P3,both_delays,lambda_over_d_A,12,-0.05266734318576843,-0.14644020486343612
+F1P3,both_delays,lambda_over_d_A,13,-0.8327520957173025,-0.9969511198067831
+F1P3,both_delays,lambda_over_d_A,14,-0.4803085249204053,0.9001032689144907
+F1P3,both_delays,lambda_over_d_A,15,-0.023050490473403993,0.09684785089229143
+F1P3,both_delays,lambda_over_d_A,16,-0.8327520957173025,0.9969511198067831
+F1P3,both_delays,lambda_over_d_A,17,-0.4803085249204053,-0.9001032689144907
+F1P3,both_delays,lambda_over_d_A,18,-0.023050490473403993,-0.09684785089229143
+F1P3,both_delays,lambda_over_d_A,19,-0.6910379529775998,-0.9498288582531271
+F1P3,both_delays,lambda_over_d_A,20,-0.6419001437795291,0.9360403400550142
+F1P3,both_delays,lambda_over_d_A,21,-0.0031730143539836332,0.013788518198112918
+F1P3,both_delays,lambda_over_d_A,22,-0.6910379529775998,0.9498288582531271
+F1P3,both_delays,lambda_over_d_A,23,-0.6419001437795291,-0.9360403400550142
+F1P3,both_delays,lambda_over_d_A,24,-0.0031730143539836332,-0.013788518198112918
+F1P3,both_delays,lambda_over_d_A,25,-0.6841470810842676,-0.9478316721632642
+F1P3,both_delays,lambda_over_d_A,26,-0.6489712761415305,0.9379595434255446
+F1P3,both_delays,lambda_over_d_A,27,-0.002992753885313067,0.009872128737719803
+F1P3,both_delays,lambda_over_d_A,28,-0.6841470810842676,0.9478316721632642
+F1P3,both_delays,lambda_over_d_A,29,-0.6489712761415305,-0.9379595434255446
+F1P3,both_delays,lambda_over_d_A,30,-0.002992753885313067,-0.009872128737719803
+F1P3,both_delays,lambda_over_d_A,31,-0.6814983461088222,-0.9470319536831154
+F1P3,both_delays,lambda_over_d_A,32,-0.6516930805271405,0.9386661413362256
+F1P3,both_delays,lambda_over_d_A,33,-0.0029196844751490044,0.008365812346890237
+F1P3,both_delays,lambda_over_d_A,34,-0.6814983461088222,0.9470319536831154
+F1P3,both_delays,lambda_over_d_A,35,-0.6516930805271405,-0.9386661413362256
+F1P3,both_delays,lambda_over_d_A,36,-0.0029196844751490044,-0.008365812346890237
+F1P3,both_delays,lambda_over_d_A,37,-0.6790045888825358,-0.9463110366173192
+F1P3,both_delays,lambda_over_d_A,38,-0.654232069240868,0.9393575096674744
+F1P3,both_delays,lambda_over_d_A,39,-0.002874452987706791,0.006953526949844869
+F1P3,both_delays,lambda_over_d_A,40,-0.6790045888825358,0.9463110366173192
+F1P3,both_delays,lambda_over_d_A,41,-0.654232069240868,-0.9393575096674744
+F1P3,both_delays,lambda_over_d_A,42,-0.002874452987706791,-0.006953526949844869
+F1P3,both_delays,lambda_over_d_A,43,-0.669723326853884,-0.943667059358329
+F1P3,both_delays,lambda_over_d_A,44,-0.663605366077405,0.9419496294737425
+F1P3,both_delays,lambda_over_d_A,45,-0.002782418179823136,0.001717429884586585
+F1P3,both_delays,lambda_over_d_A,46,-0.669723326853884,0.943667059358329
+F1P3,both_delays,lambda_over_d_A,47,-0.663605366077405,-0.9419496294737425
+F1P3,both_delays,lambda_over_d_A,48,-0.002782418179823136,-0.001717429884586585
+F1P3,both_delays,lambda_over_d_A,49,-0.6666828263612077,-0.9428135804957478
+F1P3,both_delays,lambda_over_d_A,50,-0.6666505055042709,0.942804507397019
+F1P3,both_delays,lambda_over_d_A,51,-0.0027777792456341833,9.073098728960668e-06
+F1P3,both_delays,lambda_over_d_A,52,-0.6666828263612077,0.9428135804957478
+F1P3,both_delays,lambda_over_d_A,53,-0.6666505055042709,-0.942804507397019
+F1P3,both_delays,lambda_over_d_A,54,-0.0027777792456341833,-9.073098728960668e-06
+F1P3,both_delays,lambda_over_d_A,55,-0.6666675461551068,-0.9428092895907649
+F1P3,both_delays,lambda_over_d_A,56,-0.6666657865954623,0.9428087956478461
+F1P3,both_delays,lambda_over_d_A,57,-0.0027777783605422357,4.939429187714338e-07
+F1P3,both_delays,lambda_over_d_A,58,-0.6666675461551068,0.9428092895907649
+F1P3,both_delays,lambda_over_d_A,59,-0.6666657865954623,-0.9428087956478461
+F1P3,both_delays,lambda_over_d_A,60,-0.0027777783605422357,-4.939429187714338e-07
+F1P3,both_delays,lambda_over_d_A,61,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,62,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,63,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,64,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,65,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,66,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,67,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,68,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,69,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,70,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,71,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,72,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,73,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,74,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,75,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,76,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,77,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,78,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,79,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,80,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,81,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,82,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,83,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,84,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,85,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,86,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,87,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,88,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,89,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,90,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,91,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,92,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,93,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,94,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,95,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,96,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,97,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,98,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,99,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,100,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,101,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,102,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,103,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,104,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,105,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,106,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,107,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,108,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,109,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,110,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,111,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,112,-0.6666666666666666,-0.9428090415820634
+F1P3,both_delays,lambda_over_d_A,113,-0.6666666666666667,0.9428090415820636
+F1P3,both_delays,lambda_over_d_A,114,-0.6666666666666666,-0.9428090415820634
